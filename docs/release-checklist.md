@@ -2,7 +2,7 @@
 
 **Status:** Living release gate. Items marked **[x] Done in repo** are implemented and verifiable from the repository; items marked **[ ] Owner action** require the release owner, GitHub Actions, Google Play Console, or a real device. **Do not publish to Google Play until every blocker is closed.**
 
-> **Current release blockers:** (1) final Android package ID is pending user confirmation (placeholder `com.example.pickyourlovelines`; final must end in `.pickyourlovelines`); (2) workflows/tests have not yet run in GitHub Actions from this workspace; (3) no signed release AAB exists yet (debug APK workflow only); (4) Play Console declarations, store graphics, and bracketed policy/listing placeholders are not filled in; (5) launcher icons are not configured in the export preset.
+> **Current release blockers:** (1) final Android package ID is pending user confirmation (placeholder `com.example.pickyourlovelines`; final must end in `.pickyourlovelines`); (2) no signed release AAB exists yet (debug APK workflow only); (3) Play Console declarations, store graphics, and bracketed policy/listing placeholders are not filled in; (4) launcher icons are not configured in the export preset. **Verified green on GitHub at commit `6cec391` on 2026-12-25:** `CI` run #2 and `Android Debug APK` run #2 (artifact `pickyll-debug-apk`); see Sections C.2 and H for run and artifact URLs.
 
 ---
 
@@ -54,12 +54,12 @@ git status --short                      # no unexpected changes after regenerati
 - [x] `node --test tests/story.test.mjs` passes locally (19/19: schema, catalog, clue/ending consistency, all six endings, heart-choice boundaries, E5 paths, flags/Love Lines, timed choice, randomized playthroughs, aux data).
 - [x] `node tools/_build_aux.mjs` is idempotent (`story/locales/en.json` unchanged on rerun; 541 keys).
 - [x] Static verification of every `engine.t()` / `format_key()` key used by scripts against `story/locales/en.json`, asset existence for all 9 backgrounds, 32 portraits, 5 outfits, 37 audio files, and `icon.svg`.
-- [ ] **Owner action (remote):** `.github/workflows/ci.yml` `docs-and-data` job green on GitHub (docs exist, JSON valid, Node story tests).
-- [ ] **Owner action (remote):** `.github/workflows/ci.yml` `godot-headless-tests` job green on GitHub (`godot --headless --path . --import`, then `godot --headless --path . --script tests/run_tests.gd`). The GDScript suite cannot be run in this workspace (no local Godot binary by design); it covers script compilation, catalog/assets, deduction rules, all six endings, manual board D4 gate, save/load round trip, Love Style math, ads/consent/bonus rules, and chapter replay.
+- [x] **Verified green on GitHub (2026-12-25, commit `6cec391`):** `.github/workflows/ci.yml` `docs-and-data` job — docs exist, JSON valid, Node story tests (19/19). Run #2: https://github.com/ZAIBITECH12/pick-your-ll/actions/runs/51661421988
+- [x] **Verified green on GitHub (2026-12-25, commit `6cec391`):** `.github/workflows/ci.yml` `godot-headless-tests` job (`godot --headless --path . --import`, then `godot --headless --path . --script tests/run_tests.gd`; exit 0, 845 checks / 0 failures). Run #2: https://github.com/ZAIBITECH12/pick-your-ll/actions/runs/51661421988. The same GDScript suite also passes locally against Godot 4.3-stable (845 checks / 0 failures); it covers script compilation, catalog/assets, deduction rules, all six endings, manual board D4 gate, save/load round trip, Love Style math, ads/consent/bonus rules, and chapter replay.
 
 ### C.2 GitHub Actions debug APK
 
-- [ ] **Owner action (remote):** `.github/workflows/android-debug.yml` runs (push to `main` or manual dispatch) and uploads artifact **`pickyll-debug-apk`** containing `build/pickyll-debug.apk`.
+- [x] **Verified green on GitHub (2026-12-25, commit `6cec391`):** `.github/workflows/android-debug.yml` run #2 succeeded and uploaded artifact **`pickyll-debug-apk`** (artifact ID `17798567850`, 34,780,688-byte zip containing `build/pickyll-debug.apk`, 35,041,935 bytes). Run: https://github.com/ZAIBITECH12/pick-your-ll/actions/runs/51661421968 — artifact download: https://github.com/ZAIBITECH12/pick-your-ll/actions/runs/51661421968/artifacts/17798567850
 - [ ] **Owner action:** download the artifact and confirm it installs on an Android device (package `com.example.pickyourlovelines` until A1 is resolved; debug-signed, not for Play).
 
 ## D. Manual Device Smoke Test (on the CI-built APK)
@@ -117,9 +117,9 @@ Record device model, Android version, and build/run URL. Check each item:
 
 | Check | Run URL / date | Result | Notes |
 | --- | --- | --- | --- |
-| CI / `docs-and-data` | | | |
-| CI / `godot-headless-tests` | | | |
-| Android Debug APK (`pickyll-debug-apk`) | | | Device smoke test result: |
+| CI / `docs-and-data` | [CI run #2](https://github.com/ZAIBITECH12/pick-your-ll/actions/runs/51661421988) - 2026-12-25 (commit `6cec391`) | Success | Docs exist, JSON valid, Node story tests 19/19 pass. |
+| CI / `godot-headless-tests` | [CI run #2](https://github.com/ZAIBITECH12/pick-your-ll/actions/runs/51661421988) - 2026-12-25 (commit `6cec391`) | Success | Headless import + GDScript suite: 845 checks, 0 failures. |
+| Android Debug APK (`pickyll-debug-apk`) | [Android Debug APK run #2](https://github.com/ZAIBITECH12/pick-your-ll/actions/runs/51661421968) - 2026-12-25 (commit `6cec391`) | Success | Artifact `pickyll-debug-apk` (ID `17798567850`, 34.8 MB zip containing `pickyll-debug.apk`, 35.0 MB): [download artifact](https://github.com/ZAIBITECH12/pick-your-ll/actions/runs/51661421968/artifacts/17798567850). Device smoke test result: |
 | Android Release AAB | | | Version code: |
 | Play internal testing | | | |
 | Production rollout | | | |
