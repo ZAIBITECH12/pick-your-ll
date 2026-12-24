@@ -1,0 +1,220 @@
+{
+  "id": "chapter1",
+  "title": "The Invitation",
+  "start": "arrival",
+  "nodes": {
+    "arrival": {
+      "id": "arrival",
+      "type": "dialogue",
+      "speaker": "Narrator",
+      "text": "The Arden Theatre glows like a lantern against the night. Gold masks shimmer beneath the lobby chandeliers, and somewhere above the crowd the stage waits in velvet darkness. Tonight, Celeste Arden's final play, The Velvet Alibi, will be unveiled to the world.",
+      "next": "milo_greeting"
+    },
+    "milo_greeting": {
+      "id": "milo_greeting",
+      "type": "dialogue",
+      "speaker": "Milo",
+      "text": "There you are, superstar curator! I was starting to think you had climbed into the prompt box and joined the props. Here is your access card, and yes, I have been holding this whole theatre together with tape, coffee, and pure charm.",
+      "next": "choice_milo"
+    },
+    "choice_milo": {
+      "id": "choice_milo",
+      "type": "choice",
+      "speaker": "Milo",
+      "text": "Milo tucks the access card into your palm and grins. 'The Rotunda opens in five minutes. How are we walking into the gala tonight?'",
+      "choices": [
+        {
+          "text": "Stay close, Milo. I need my favorite stage manager between me and the glitterati.",
+          "next": "milo_warm"
+        },
+        {
+          "text": "Like we own the spotlight. Celeste always said confidence is half the costume.",
+          "next": "milo_laugh"
+        },
+        {
+          "text": "Quietly. I want to watch the room before the room watches me.",
+          "next": "milo_soft"
+        }
+      ]
+    },
+    "milo_warm": {
+      "id": "milo_warm",
+      "type": "dialogue",
+      "speaker": "Milo",
+      "text": "Then I am not leaving your side all night. Consider me your extremely handsome shield, complete with a headset and a very serious clipboard.",
+      "next": "rotunda_arrival"
+    },
+    "milo_laugh": {
+      "id": "milo_laugh",
+      "type": "dialogue",
+      "speaker": "Milo",
+      "text": "That is the Celeste spirit! Chin up, shoulders back, and if anyone asks for a quote, point them at me. I will say something unforgettable about lighting cues.",
+      "next": "rotunda_arrival"
+    },
+    "milo_soft": {
+      "id": "milo_soft",
+      "type": "dialogue",
+      "speaker": "Milo",
+      "text": "Smart. You always did see the whole stage while everyone else stared at the curtain. I will keep the crowd busy while you do your quiet detective thing.",
+      "next": "rotunda_arrival"
+    },
+    "rotunda_arrival": {
+      "id": "rotunda_arrival",
+      "type": "dialogue",
+      "speaker": "Narrator",
+      "text": "The Rotunda smells of roses and old wood. At its center, beneath a glass case, lies the only complete manuscript of The Velvet Alibi, its pages glowing warmly under a single brass lamp. Three guests stand nearby, each watching the case in a different way.",
+      "next": "wren_intro"
+    },
+    "wren_intro": {
+      "id": "wren_intro",
+      "type": "dialogue",
+      "speaker": "Wren",
+      "text": "Keep your hands where I can see them, curator. Wren Okafor, security consultant. I spent two weeks learning every corner of this theatre, and I would rather not start tonight with an amateur suspect.",
+      "next": "choice_wren"
+    },
+    "choice_wren": {
+      "id": "choice_wren",
+      "type": "choice",
+      "speaker": "Wren",
+      "text": "Wren's gold pocket watch clicks shut. 'You know this play better than anyone in the room. So tell me, what exactly am I looking at?'",
+      "choices": [
+        {
+          "text": "Celeste's last play. I would trust its future to no one who has not read it.",
+          "next": "wren_sincere"
+        },
+        {
+          "text": "A masterpiece that deserves a better lock than that case.",
+          "next": "wren_tease"
+        },
+        {
+          "text": "Something someone in this room wants badly enough to steal.",
+          "next": "wren_intrigued"
+        }
+      ]
+    },
+    "wren_sincere": {
+      "id": "wren_sincere",
+      "type": "dialogue",
+      "speaker": "Wren",
+      "text": "A fair answer. Celeste Arden was a difficult woman to impress and a harder one to forget. I suspect she chose her curator carefully.",
+      "next": "theo_intro"
+    },
+    "wren_tease": {
+      "id": "wren_tease",
+      "type": "dialogue",
+      "speaker": "Wren",
+      "text": "A lock is only a promise with a mechanism attached. But I will admit, that almost made me smile. Almost.",
+      "next": "theo_intro"
+    },
+    "wren_intrigued": {
+      "id": "wren_intrigued",
+      "type": "dialogue",
+      "speaker": "Wren",
+      "text": "Now that is a theory. I prefer facts. Keep your eyes open, curator, and we may get along very well.",
+      "next": "theo_intro"
+    },
+    "theo_intro": {
+      "id": "theo_intro",
+      "type": "dialogue",
+      "speaker": "Theo",
+      "text": "Theo Calloway, of the Calloway Foundation, though please do not hold my surname against me. He smiles warmly and gestures to the manuscript. 'Celeste made the Arden feel like home to everyone who walked through those doors. I would like to help keep it that way.'",
+      "next": "choice_theo"
+    },
+    "choice_theo": {
+      "id": "choice_theo",
+      "type": "choice",
+      "speaker": "Theo",
+      "text": "The orchestra begins a soft waltz. Theo offers you his hand. 'May I steal you for the first dance, curator? Or would you rather keep guarding the treasure?'",
+      "choices": [
+        {
+          "text": "Only if you promise not to steal the spotlight.",
+          "next": "theo_tease"
+        },
+        {
+          "text": "I would like that. But first, tell me why the foundation cares so much about one play.",
+          "next": "theo_honest"
+        },
+        {
+          "text": "Let us watch the room first. I want to see who is watching the case.",
+          "next": "theo_observant"
+        }
+      ]
+    },
+    "theo_tease": {
+      "id": "theo_tease",
+      "type": "dialogue",
+      "speaker": "Theo",
+      "text": "You wound me. I am an excellent dancer, and I only steal the spotlight when it is offered. He bows with an easy laugh, and for a moment the gala feels lighter.",
+      "next": "dahlia_intro"
+    },
+    "theo_honest": {
+      "id": "theo_honest",
+      "type": "dialogue",
+      "speaker": "Theo",
+      "text": "Because a theatre is more than its walls. His smile softens into something real. 'My family's name is on the invitation. I would like to be proud of what comes after it.'",
+      "next": "dahlia_intro"
+    },
+    "theo_observant": {
+      "id": "theo_observant",
+      "type": "dialogue",
+      "speaker": "Theo",
+      "text": "Clever. He lowers his voice and follows your gaze around the Rotunda. 'Then let us be subtle detectives together. Do you see the journalist by the column? She has photographed that case four times.'",
+      "next": "dahlia_intro"
+    },
+    "dahlia_intro": {
+      "id": "dahlia_intro",
+      "type": "dialogue",
+      "speaker": "Dahlia",
+      "text": "Dahlia Reyes, investigative desk. Her camera shutter clicks once, quick as a heartbeat. 'A playwright-in-residence and guest curator. Tell me, does Celeste's final play end with a twist, or with a confession?'",
+      "next": "wren_warning"
+    },
+    "wren_warning": {
+      "id": "wren_warning",
+      "type": "dialogue",
+      "speaker": "Wren",
+      "text": "Eleven fifty. The Blackout Waltz. Wren closes her pocket watch and looks toward the lighting booth. 'Ninety seconds of darkness is a long time in a room full of secrets. Stay where I can see you.'",
+      "next": "blackout"
+    },
+    "blackout": {
+      "id": "blackout",
+      "type": "dialogue",
+      "speaker": "Narrator",
+      "text": "The chandeliers plunge into darkness on the first waltz note. In the black, a latch clicks; a soft footstep brushes past you. Then the lights blaze back, the glass case stands open and empty, and your hand is resting on the latch.",
+      "next": "choice_final"
+    },
+    "choice_final": {
+      "id": "choice_final",
+      "type": "choice",
+      "speaker": "Wren",
+      "text": "The music stops. Every mask in the Rotunda turns toward you. Wren steps forward, calm as a drawn breath. 'You were closest to the case. Give me one reason to trust you.'",
+      "choices": [
+        {
+          "text": "Trust me. I will help you find who took it and bring Celeste's play home.",
+          "next": "ending_steady_hands"
+        },
+        {
+          "text": "Look at the latch. Pale chalk dust, and it leads backstage. Whoever did this knows this theatre in the dark.",
+          "next": "ending_chalk_trail"
+        }
+      ]
+    },
+    "ending_steady_hands": {
+      "id": "ending_steady_hands",
+      "type": "end",
+      "speaker": "Narrator",
+      "text": "You keep your hand steady on the latch and lift your voice so the whole Rotunda can hear. 'No one leaves. The play is not over yet.' Wren studies you for a heartbeat, then a slow, rare smile touches her lips. 'Good answer, curator. Let us go find our thief together.'",
+      "end": true,
+      "ending": true,
+      "ending_id": "ending_steady_hands"
+    },
+    "ending_chalk_trail": {
+      "id": "ending_chalk_trail",
+      "type": "end",
+      "speaker": "Narrator",
+      "text": "You crouch beside the case and point to a faint smear of pale chalk on the latch plate, then to tiny white prints leading toward the backstage door. Wren's gaze follows yours and sharpens. 'Show me,' she says quietly, and her shoulder brushes yours as you both turn toward the dark.",
+      "end": true,
+      "ending": true,
+      "ending_id": "ending_chalk_trail"
+    }
+  }
+}

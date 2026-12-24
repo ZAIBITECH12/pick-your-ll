@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "1.0.0",
+  "storyId": "pick-your-love-lines",
+  "defaultLocale": "en",
+  "startChapterId": "ch_sample",
+  "characters": [
+    {
+      "id": "chr_wren",
+      "nameKey": "character.wren.name",
+      "roleKey": "character.wren.role",
+      "routeType": "romance",
+      "startingMeters": {
+        "romance": 20,
+        "trust": 30
+      }
+    }
+  ],
+  "clues": [
+    {
+      "id": "clue_sample",
+      "chapterId": "ch_sample",
+      "kind": "optional",
+      "titleKey": "clue.sample.title",
+      "summaryKey": "clue.sample.summary",
+      "sourceKey": "clue.sample.source"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch_sample",
+      "order": 1,
+      "titleKey": "chapter.sample.title",
+      "summaryKey": "chapter.sample.summary",
+      "entryNodeId": "sample_n01",
+      "nodes": [
+        {
+          "id": "sample_n01",
+          "type": "dialogue",
+          "textKey": "node.sample.n01.text",
+          "nextNodeId": "sample_n02"
+        },
+        {
+          "id": "sample_n02",
+          "type": "dialogue",
+          "speakerId": "chr_wren",
+          "textKey": "node.sample.n02.text",
+          "nextNodeId": "sample_n03_choice"
+        },
+        {
+          "id": "sample_n03_choice",
+          "type": "choice",
+          "promptKey": "node.sample.n03.prompt",
+          "choices": [
+            {
+              "id": "sample_n03_sweet",
+              "textKey": "choice.sample.n03.sweet",
+              "lineType": "sweet",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 2,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.sample.reassured_wren"
+                ]
+              },
+              "nextNodeId": "sample_n04_branch"
+            },
+            {
+              "id": "sample_n03_bold",
+              "textKey": "choice.sample.n03.bold",
+              "lineType": "bold",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 4,
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.sample.challenged_wren"
+                ]
+              },
+              "nextNodeId": "sample_n04_branch"
+            },
+            {
+              "id": "sample_n03_mysterious",
+              "textKey": "choice.sample.n03.mysterious",
+              "lineType": "mysterious",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 1,
+                    "trust": 3
+                  }
+                ],
+                "addClueIds": [
+                  "clue_sample"
+                ],
+                "setMemoryFlags": [
+                  "flag.sample.noticed_case"
+                ]
+              },
+              "nextNodeId": "sample_n04_branch"
+            }
+          ]
+        },
+        {
+          "id": "sample_n04_branch",
+          "type": "branch",
+          "branches": [
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.sample.reassured_wren",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "sample_n05_callback"
+            }
+          ],
+          "defaultNextNodeId": "sample_n06_default"
+        },
+        {
+          "id": "sample_n05_callback",
+          "type": "dialogue",
+          "speakerId": "chr_wren",
+          "textKey": "node.sample.n05.callback",
+          "nextNodeId": "sample_end"
+        },
+        {
+          "id": "sample_n06_default",
+          "type": "dialogue",
+          "speakerId": "chr_wren",
+          "textKey": "node.sample.n06.default",
+          "nextNodeId": "sample_end"
+        },
+        {
+          "id": "sample_end",
+          "type": "end",
+          "endingId": "sample_end"
+        }
+      ]
+    }
+  ]
+}

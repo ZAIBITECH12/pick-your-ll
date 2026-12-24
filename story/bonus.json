@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "rewards": [
+    {
+      "id": "bonus_scene_after_hours",
+      "kind": "scene",
+      "nameKey": "bonus.scene.name",
+      "descriptionKey": "bonus.scene.description"
+    },
+    {
+      "id": "outfit_bonus_starlight",
+      "kind": "outfit",
+      "nameKey": "outfit.bonus_starlight.name",
+      "descriptionKey": "outfit.bonus_starlight.description"
+    },
+    {
+      "id": "outfit_bonus_velvet_rose",
+      "kind": "outfit",
+      "nameKey": "outfit.bonus_velvet_rose.name",
+      "descriptionKey": "outfit.bonus_velvet_rose.description"
+    }
+  ],
+  "scene": {
+    "bodyKeys": [
+      "bonus.scene.p1",
+      "bonus.scene.p2",
+      "bonus.scene.p3"
+    ]
+  }
+}

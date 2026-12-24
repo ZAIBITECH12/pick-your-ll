@@ -1,0 +1,187 @@
+name: CI
+
+# Continuous integration for Pick Your Love Lines.
+# 1. Lightweight documentation, JSON, and Node story-engine tests (no dependencies).
+# 2. Godot 4 headless import + GDScript test suite.
+# The Android debug APK build lives in .github/workflows/android-debug.yml.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: 4.3-stable
+
+jobs:
+  docs-and-data:
+    name: Docs, JSON, and Node story tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+
+      - name: Check required docs exist
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+
+          const requiredDocs = [
+            'README.md',
+            'CREDITS.md',
+            'docs/repo-audit.md',
+            'docs/design.md',
+            'docs/outline.md',
+            'docs/characters.md',
+            'docs/love-lines.md',
+            'docs/story-schema.md',
+            'docs/clue-matrix.md',
+            'docs/art-needs.md',
+            'docs/phase1-review.md',
+            'docs/privacy-policy.md',
+            'docs/store-listing.md',
+            'docs/release-checklist.md',
+            'docs/signing-guide.md',
+          ];
+
+          const failures = [];
+
+          for (const file of requiredDocs) {
+            if (!fs.existsSync(file)) {
+              failures.push(`${file} (missing)`);
+              console.log(`MISSING ${file}`);
+              continue;
+            }
+
+            const { size } = fs.statSync(file);
+            if (size === 0) {
+              failures.push(`${file} (empty)`);
+              console.log(`EMPTY   ${file}`);
+              continue;
+            }
+
+            console.log(`OK      ${file} (${size} bytes)`);
+          }
+
+          if (failures.length > 0) {
+            console.error(`Documentation check failed: ${failures.join(', ')}`);
+            process.exit(1);
+          }
+
+          console.log(`All ${requiredDocs.length} required documents are present and non-empty.`);
+          NODE
+
+      - name: Validate schema and story JSON
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+
+          const requiredJson = [
+            'schema/story.schema.json',
+            'story/sample-chapter.json',
+            'story/story.json',
+            'story/locales/en.json',
+            'story/deductions.json',
+            'story/outfits.json',
+            'story/timed.json',
+            'story/bonus.json',
+            'story/endings.json',
+          ];
+
+          const normalize = (file) => file.split(path.sep).join('/');
+
+          function collectJsonFiles(dir, found = []) {
+            if (!fs.existsSync(dir)) return found;
+
+            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+              const fullPath = path.join(dir, entry.name);
+              if (entry.isDirectory()) {
+                collectJsonFiles(fullPath, found);
+              } else if (entry.isFile() && entry.name.endsWith('.json')) {
+                found.push(normalize(fullPath));
+              }
+            }
+            return found;
+          }
+
+          const files = [...new Set([
+            ...collectJsonFiles('schema'),
+            ...collectJsonFiles('story'),
+          ])].sort();
+
+          let failed = false;
+
+          for (const required of requiredJson) {
+            if (!files.includes(required)) {
+              console.error(`MISSING ${required}`);
+              failed = true;
+            }
+          }
+
+          if (files.length === 0) {
+            console.error('No JSON files found under schema/ or story/.');
+            process.exit(1);
+          }
+
+          for (const file of files) {
+            try {
+              const parsed = JSON.parse(fs.readFileSync(file, 'utf8'));
+              const kind = Array.isArray(parsed) ? 'array' : typeof parsed;
+              console.log(`VALID   ${file} (${kind})`);
+            } catch (error) {
+              console.error(`INVALID ${file}: ${error.message}`);
+              failed = true;
+            }
+          }
+
+          if (failed) {
+            console.error('Schema/story JSON validation failed.');
+            process.exit(1);
+          }
+
+          console.log(`Parsed ${files.length} schema/story JSON file(s) successfully.`);
+          NODE
+
+      - name: Run Node story tests
+        run: node --test tests/story.test.mjs
+
+  godot-headless-tests:
+    name: Godot 4 headless test suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Install Godot 4
+        shell: bash
+        run: |
+          set -euo pipefail
+          GODOT_ZIP="$RUNNER_TEMP/godot.zip"
+          GODOT_DIR="$RUNNER_TEMP/godot"
+          mkdir -p "$GODOT_DIR"
+          curl -fsSL -o "$GODOT_ZIP" \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          unzip -q -o "$GODOT_ZIP" -d "$GODOT_DIR"
+          sudo install -m 0755 "$GODOT_DIR/Godot_v${GODOT_VERSION}_linux.x86_64" /usr/local/bin/godot
+          godot --version
+
+      - name: Import project headlessly
+        run: godot --headless --path . --import
+
+      - name: Run GDScript test suite
+        run: godot --headless --path . --script tests/run_tests.gd

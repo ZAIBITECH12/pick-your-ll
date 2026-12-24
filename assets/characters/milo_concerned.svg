@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800" role="img" aria-label="Milo Quintero concerned">
+<defs>
+  <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24130F"/><stop offset="1" stop-color="#070609"/></linearGradient>
+  <radialGradient id="rim" cx="50%" cy="34%" r="58%"><stop offset="0" stop-color="#D4A24C" stop-opacity="0.28"/><stop offset="1" stop-color="#D4A24C" stop-opacity="0"/></radialGradient>
+  <clipPath id="bodyClip"><path d="M120 800 L146 590 Q192 522 250 502 L350 502 Q408 522 454 590 L480 800 Z"/></clipPath>
+</defs>
+<ellipse cx="300" cy="420" rx="250" ry="360" fill="url(#rim)"/>
+<path d="M120 800 L146 590 Q192 522 250 502 L350 502 Q408 522 454 590 L480 800 Z" fill="url(#body)" stroke="#D4A24C" stroke-width="7"/>
+<g clip-path="url(#bodyClip)">
+  <path d="M150 800 Q190 620 300 610 Q410 620 450 800 Z" fill="#4A1420" fill-opacity="0.7"/>
+  <path d="M300 610 L300 800" stroke="#D4A24C" stroke-width="5" stroke-opacity="0.7"/>
+</g>
+<path d="M258 470 L258 540 Q300 566 342 540 L342 470 Z" fill="#24130F" stroke="#D4A24C" stroke-opacity="0.6" stroke-width="5"/>
+<ellipse cx="300" cy="278" rx="106" ry="140" fill="#24130F" stroke="#D4A24C" stroke-width="7"/>
+<path d="M216 330 Q220 398 300 432 Q380 398 384 330" fill="none" stroke="#D4A24C" stroke-opacity="0.2" stroke-width="4"/>
+<g fill="#160C0B" stroke="#D4A24C" stroke-opacity="0.5" stroke-width="4"><circle cx="232" cy="196" r="42"/><circle cx="280" cy="150" r="46"/><circle cx="340" cy="150" r="44"/><circle cx="382" cy="202" r="40"/><circle cx="210" cy="250" r="32"/><circle cx="396" cy="252" r="30"/></g>
+<path d="M190 538 L300 650 L250 704 L144 604 Z" fill="#2C1911" stroke="#D4A24C" stroke-width="5"/><path d="M410 538 L300 650 L350 704 L456 604 Z" fill="#2C1911" stroke="#D4A24C" stroke-width="5"/><path d="M300 650 L300 800" stroke="#D4A24C" stroke-width="5"/><path d="M300 650 Q380 700 430 660" fill="none" stroke="#F0D58A" stroke-width="5"/><circle cx="430" cy="660" r="10" fill="#F0D58A"/><circle cx="276" cy="720" r="7" fill="#F0D58A"/><circle cx="276" cy="746" r="7" fill="#F0D58A"/>
+<path d="M246 250 L276 262 M324 262 L354 250" stroke="#F6EBDD" stroke-width="7" stroke-linecap="round"/><path d="M278 330 Q300 314 322 330" fill="none" stroke="#F6EBDD" stroke-width="6" stroke-linecap="round"/>
+
+</svg>
+

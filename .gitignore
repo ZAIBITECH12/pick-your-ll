@@ -1,0 +1,15 @@
+# Godot 4 editor and import cache
+.godot/
+
+# Exported builds and packages
+build/
+*.apk
+*.aab
+*.pck
+
+# Local Android/Gradle build state and signing material
+android/build/
+android/.gradle/
+local.properties
+*.keystore
+*.jks

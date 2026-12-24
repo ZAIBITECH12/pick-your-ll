@@ -1,0 +1,648 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pick Your Love Lines Story Document",
+  "description": "Schema for a translation-key-only story document covering characters, clues, chapters, nodes, choices, Love Lines, effects, callbacks, and localization key references. Player-facing prose lives in separate locale catalogs, never in story data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "storyId",
+    "defaultLocale",
+    "startChapterId",
+    "characters",
+    "clues",
+    "chapters"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "storyId": {
+      "$ref": "#/$defs/id"
+    },
+    "defaultLocale": {
+      "$ref": "#/$defs/localeTag"
+    },
+    "startChapterId": {
+      "$ref": "#/$defs/id"
+    },
+    "characters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/character"
+      }
+    },
+    "clues": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/clue"
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/chapter"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80,
+      "pattern": "^[A-Za-z][A-Za-z0-9]*(?:[._-][A-Za-z0-9]+)*$",
+      "description": "Stable identifier for a story entity, node, choice, clue, ending, or chapter. Examples: C01, E1, ch01, chr_wren, sample_n03_sweet."
+    },
+    "localizationKey": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 160,
+      "pattern": "^[a-z][a-z0-9]*(?:[._-][a-z0-9]+)+$",
+      "description": "Lowercase dotted key resolved from a locale catalog. Story data stores this key instead of player-facing prose."
+    },
+    "memoryFlagId": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 120,
+      "pattern": "^flag(?:\\.[a-z0-9_]+)+$",
+      "description": "Namespaced boolean memory flag set during a run and tested by later callbacks."
+    },
+    "localeTag": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$",
+      "description": "BCP 47-style locale tag, such as en or pt-BR."
+    },
+    "statChange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "characterId"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "romance"
+          ]
+        },
+        {
+          "required": [
+            "trust"
+          ]
+        }
+      ],
+      "properties": {
+        "characterId": {
+          "$ref": "#/$defs/id"
+        },
+        "romance": {
+          "type": "integer",
+          "minimum": -20,
+          "maximum": 20,
+          "description": "Delta applied to the character's Romance meter, clamped to 0-100 at runtime."
+        },
+        "trust": {
+          "type": "integer",
+          "minimum": -20,
+          "maximum": 20,
+          "description": "Delta applied to the character's Trust meter, clamped to 0-100 at runtime."
+        }
+      }
+    },
+    "effects": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "stats": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/statChange"
+          }
+        },
+        "addClueIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "setMemoryFlags": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/memoryFlagId"
+          }
+        }
+      },
+      "description": "State changes applied once when a node is entered or a choice is selected. Story effects are explicit in data; the engine adds no hidden stat deltas."
+    },
+    "clueCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "clueId"
+      ],
+      "properties": {
+        "type": {
+          "const": "hasClue"
+        },
+        "clueId": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "memoryFlagCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "flag"
+      ],
+      "properties": {
+        "type": {
+          "const": "memoryFlag"
+        },
+        "flag": {
+          "$ref": "#/$defs/memoryFlagId"
+        },
+        "equals": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "statCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "characterId",
+        "stat",
+        "op",
+        "value"
+      ],
+      "properties": {
+        "type": {
+          "const": "stat"
+        },
+        "characterId": {
+          "$ref": "#/$defs/id"
+        },
+        "stat": {
+          "enum": [
+            "romance",
+            "trust"
+          ]
+        },
+        "op": {
+          "enum": [
+            "gte",
+            "lte",
+            "gt",
+            "lt",
+            "eq"
+          ]
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "condition": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/clueCondition"
+        },
+        {
+          "$ref": "#/$defs/memoryFlagCondition"
+        },
+        {
+          "$ref": "#/$defs/statCondition"
+        }
+      ],
+      "description": "A condition tested by a branch case or a choice. Arrays of conditions are combined with logical AND."
+    },
+    "character": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "nameKey",
+        "roleKey",
+        "routeType",
+        "startingMeters"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "nameKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "roleKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "bioKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "routeType": {
+          "enum": [
+            "romance",
+            "platonic"
+          ]
+        },
+        "startingMeters": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "trust"
+          ],
+          "properties": {
+            "romance": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "trust": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "routeType": {
+                "const": "romance"
+              }
+            },
+            "required": [
+              "routeType"
+            ]
+          },
+          "then": {
+            "properties": {
+              "startingMeters": {
+                "required": [
+                  "romance",
+                  "trust"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "startingMeters": {
+                "properties": {
+                  "romance": false
+                }
+              }
+            }
+          }
+        }
+      ],
+      "description": "An adult cast member. Romance routes have both Romance and Trust meters; platonic routes have Trust only. The protagonist is built in and is not listed here."
+    },
+    "clue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "chapterId",
+        "kind",
+        "titleKey",
+        "summaryKey"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "chapterId": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "enum": [
+            "critical",
+            "optional"
+          ]
+        },
+        "titleKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "summaryKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "sourceKey": {
+          "$ref": "#/$defs/localizationKey"
+        }
+      },
+      "description": "A collectible clue card. titleKey, summaryKey, and optional sourceKey resolve to complete localized strings."
+    },
+    "choice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "textKey",
+        "nextNodeId"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "textKey": {
+          "$ref": "#/$defs/localizationKey",
+          "description": "The full localized dialogue line the player selects. For typed Love Lines this is also the collectible quote."
+        },
+        "lineType": {
+          "enum": [
+            "sweet",
+            "bold",
+            "mysterious"
+          ],
+          "description": "Marks the choice as a Love Line. Omit for neutral or investigative choices."
+        },
+        "effects": {
+          "$ref": "#/$defs/effects"
+        },
+        "conditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/condition"
+          },
+          "description": "When present, the choice is offered only if every condition matches."
+        },
+        "nextNodeId": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "dialogueNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "textKey",
+        "nextNodeId"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "dialogue"
+        },
+        "speakerId": {
+          "$ref": "#/$defs/id",
+          "description": "Character ID from characters, or the reserved value protagonist. Omit for narration."
+        },
+        "expressionId": {
+          "enum": [
+            "neutral",
+            "warm",
+            "amused",
+            "surprised",
+            "concerned",
+            "guarded",
+            "vulnerable",
+            "blush"
+          ],
+          "description": "Optional portrait expression for the speaker. Ignored for narration."
+        },
+        "backgroundId": {
+          "$ref": "#/$defs/id",
+          "description": "Optional background asset ID to show from this node onward."
+        },
+        "musicId": {
+          "$ref": "#/$defs/id",
+          "description": "Optional music cue ID to play from this node onward."
+        },
+        "textKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "effects": {
+          "$ref": "#/$defs/effects"
+        },
+        "nextNodeId": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "choiceNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "choices"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "choice"
+        },
+        "backgroundId": {
+          "$ref": "#/$defs/id",
+          "description": "Optional background asset ID to show while this choice is displayed."
+        },
+        "musicId": {
+          "$ref": "#/$defs/id",
+          "description": "Optional music cue ID to play while this choice is displayed."
+        },
+        "promptKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/choice"
+          }
+        }
+      }
+    },
+    "branchTarget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "when",
+        "nextNodeId"
+      ],
+      "properties": {
+        "when": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "nextNodeId": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "branchNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "branches",
+        "defaultNextNodeId"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "branch"
+        },
+        "branches": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/branchTarget"
+          },
+          "description": "Cases are tested in order; the first case whose conditions all match is taken."
+        },
+        "defaultNextNodeId": {
+          "$ref": "#/$defs/id",
+          "description": "Target used when no branch case matches. This is how later dialogue callbacks fall back to the default line."
+        }
+      }
+    },
+    "endNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "const": "end"
+        },
+        "endingId": {
+          "$ref": "#/$defs/id",
+          "description": "Ending identifier such as E1-E6 for story endings, or a chapter-terminal marker."
+        },
+        "nextChapterId": {
+          "$ref": "#/$defs/id",
+          "description": "Next chapter entry when this end node closes a chapter on a cliffhanger."
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "endingId"
+          ]
+        },
+        {
+          "required": [
+            "nextChapterId"
+          ]
+        }
+      ],
+      "description": "Terminal node for a chapter or story. Provide exactly one of endingId or nextChapterId."
+    },
+    "node": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/dialogueNode"
+        },
+        {
+          "$ref": "#/$defs/choiceNode"
+        },
+        {
+          "$ref": "#/$defs/branchNode"
+        },
+        {
+          "$ref": "#/$defs/endNode"
+        }
+      ]
+    },
+    "chapter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "titleKey",
+        "summaryKey",
+        "entryNodeId",
+        "nodes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "titleKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "summaryKey": {
+          "$ref": "#/$defs/localizationKey"
+        },
+        "entryNodeId": {
+          "$ref": "#/$defs/id"
+        },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/node"
+          }
+        }
+      }
+    },
+    "localizationCatalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "locale",
+        "messages"
+      ],
+      "properties": {
+        "locale": {
+          "$ref": "#/$defs/localeTag"
+        },
+        "messages": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "#/$defs/localizationKey"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "description": "Optional reusable subschema for a separate locale catalog file such as story/locales/en.json. Catalogs hold the localized prose keyed by localizationKey; story chapter files never do."
+    }
+  }
+}

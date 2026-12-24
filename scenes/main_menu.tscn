@@ -1,0 +1,115 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/main_menu.gd" id="1_script"]
+[ext_resource type="Theme" path="res://assets/theme.tres" id="2_theme"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.043137, 0.039216, 0.047059, 1)
+
+[node name="CurtainLeft" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 36.0
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.227451, 0.035294, 0.070588, 1)
+
+[node name="CurtainRight" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -36.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.227451, 0.035294, 0.070588, 1)
+
+[node name="SafeArea" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 96
+theme_override_constants/margin_top = 120
+theme_override_constants/margin_right = 96
+theme_override_constants/margin_bottom = 120
+
+[node name="MenuPanel" type="PanelContainer" parent="SafeArea"]
+layout_mode = 2
+
+[node name="MenuMargin" type="MarginContainer" parent="SafeArea/MenuPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 64
+
+[node name="MenuBox" type="VBoxContainer" parent="SafeArea/MenuPanel/MenuMargin"]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="SafeArea/MenuPanel/MenuMargin/MenuBox"]
+layout_mode = 2
+theme_type_variation = &"TitleLabel"
+text = "Pick Your Love Lines"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="TaglineLabel" type="Label" parent="SafeArea/MenuPanel/MenuMargin/MenuBox"]
+layout_mode = 2
+theme_type_variation = &"SubtitleLabel"
+text = "Every heart hides a line worth choosing."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Spacer" type="Control" parent="SafeArea/MenuPanel/MenuMargin/MenuBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="StartButton" type="Button" parent="SafeArea/MenuPanel/MenuMargin/MenuBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+text = "Start"
+
+[node name="SettingsButton" type="Button" parent="SafeArea/MenuPanel/MenuMargin/MenuBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+text = "Settings"
+
+[node name="QuitButton" type="Button" parent="SafeArea/MenuPanel/MenuMargin/MenuBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+text = "Quit"
+
+[node name="FooterLabel" type="Label" parent="SafeArea/MenuPanel/MenuMargin/MenuBox"]
+layout_mode = 2
+theme_type_variation = &"SubtitleLabel"
+text = "A Gold Mask Gala Mystery"
+horizontal_alignment = 1

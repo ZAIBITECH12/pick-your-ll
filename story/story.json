@@ -1,0 +1,3088 @@
+{
+  "schemaVersion": "1.0.0",
+  "storyId": "pick-your-love-lines",
+  "defaultLocale": "en",
+  "startChapterId": "ch01",
+  "characters": [
+    {
+      "id": "chr_wren",
+      "nameKey": "character.wren.name",
+      "roleKey": "character.wren.role",
+      "routeType": "romance",
+      "startingMeters": {
+        "romance": 20,
+        "trust": 30
+      }
+    },
+    {
+      "id": "chr_theo",
+      "nameKey": "character.theo.name",
+      "roleKey": "character.theo.role",
+      "routeType": "romance",
+      "startingMeters": {
+        "romance": 20,
+        "trust": 30
+      }
+    },
+    {
+      "id": "chr_dahlia",
+      "nameKey": "character.dahlia.name",
+      "roleKey": "character.dahlia.role",
+      "routeType": "romance",
+      "startingMeters": {
+        "romance": 20,
+        "trust": 30
+      }
+    },
+    {
+      "id": "chr_milo",
+      "nameKey": "character.milo.name",
+      "roleKey": "character.milo.role",
+      "routeType": "platonic",
+      "startingMeters": {
+        "trust": 30
+      }
+    }
+  ],
+  "clues": [
+    {
+      "id": "C01",
+      "chapterId": "ch01",
+      "kind": "critical",
+      "titleKey": "clue.c01.title",
+      "summaryKey": "clue.c01.summary",
+      "sourceKey": "clue.c01.source"
+    },
+    {
+      "id": "C02",
+      "chapterId": "ch01",
+      "kind": "critical",
+      "titleKey": "clue.c02.title",
+      "summaryKey": "clue.c02.summary",
+      "sourceKey": "clue.c02.source"
+    },
+    {
+      "id": "C03",
+      "chapterId": "ch02",
+      "kind": "critical",
+      "titleKey": "clue.c03.title",
+      "summaryKey": "clue.c03.summary",
+      "sourceKey": "clue.c03.source"
+    },
+    {
+      "id": "C04",
+      "chapterId": "ch02",
+      "kind": "critical",
+      "titleKey": "clue.c04.title",
+      "summaryKey": "clue.c04.summary",
+      "sourceKey": "clue.c04.source"
+    },
+    {
+      "id": "C05",
+      "chapterId": "ch02",
+      "kind": "critical",
+      "titleKey": "clue.c05.title",
+      "summaryKey": "clue.c05.summary",
+      "sourceKey": "clue.c05.source"
+    },
+    {
+      "id": "C06",
+      "chapterId": "ch03",
+      "kind": "critical",
+      "titleKey": "clue.c06.title",
+      "summaryKey": "clue.c06.summary",
+      "sourceKey": "clue.c06.source"
+    },
+    {
+      "id": "C07",
+      "chapterId": "ch03",
+      "kind": "critical",
+      "titleKey": "clue.c07.title",
+      "summaryKey": "clue.c07.summary",
+      "sourceKey": "clue.c07.source"
+    },
+    {
+      "id": "C08",
+      "chapterId": "ch03",
+      "kind": "optional",
+      "titleKey": "clue.c08.title",
+      "summaryKey": "clue.c08.summary",
+      "sourceKey": "clue.c08.source"
+    },
+    {
+      "id": "C09",
+      "chapterId": "ch04",
+      "kind": "critical",
+      "titleKey": "clue.c09.title",
+      "summaryKey": "clue.c09.summary",
+      "sourceKey": "clue.c09.source"
+    },
+    {
+      "id": "C10",
+      "chapterId": "ch04",
+      "kind": "critical",
+      "titleKey": "clue.c10.title",
+      "summaryKey": "clue.c10.summary",
+      "sourceKey": "clue.c10.source"
+    },
+    {
+      "id": "C11",
+      "chapterId": "ch04",
+      "kind": "optional",
+      "titleKey": "clue.c11.title",
+      "summaryKey": "clue.c11.summary",
+      "sourceKey": "clue.c11.source"
+    },
+    {
+      "id": "C12",
+      "chapterId": "ch05",
+      "kind": "critical",
+      "titleKey": "clue.c12.title",
+      "summaryKey": "clue.c12.summary",
+      "sourceKey": "clue.c12.source"
+    },
+    {
+      "id": "C13",
+      "chapterId": "ch05",
+      "kind": "critical",
+      "titleKey": "clue.c13.title",
+      "summaryKey": "clue.c13.summary",
+      "sourceKey": "clue.c13.source"
+    },
+    {
+      "id": "C14",
+      "chapterId": "ch05",
+      "kind": "optional",
+      "titleKey": "clue.c14.title",
+      "summaryKey": "clue.c14.summary",
+      "sourceKey": "clue.c14.source"
+    },
+    {
+      "id": "C15",
+      "chapterId": "ch06",
+      "kind": "critical",
+      "titleKey": "clue.c15.title",
+      "summaryKey": "clue.c15.summary",
+      "sourceKey": "clue.c15.source"
+    },
+    {
+      "id": "C16",
+      "chapterId": "ch06",
+      "kind": "critical",
+      "titleKey": "clue.c16.title",
+      "summaryKey": "clue.c16.summary",
+      "sourceKey": "clue.c16.source"
+    },
+    {
+      "id": "C17",
+      "chapterId": "ch06",
+      "kind": "optional",
+      "titleKey": "clue.c17.title",
+      "summaryKey": "clue.c17.summary",
+      "sourceKey": "clue.c17.source"
+    },
+    {
+      "id": "C18",
+      "chapterId": "ch07",
+      "kind": "optional",
+      "titleKey": "clue.c18.title",
+      "summaryKey": "clue.c18.summary",
+      "sourceKey": "clue.c18.source"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "order": 1,
+      "titleKey": "chapter.ch01.title",
+      "summaryKey": "chapter.ch01.summary",
+      "entryNodeId": "ch01_n01",
+      "nodes": [
+        {
+          "id": "ch01_n01",
+          "type": "dialogue",
+          "textKey": "node.ch01_n01.text",
+          "nextNodeId": "ch01_n02",
+          "backgroundId": "bg_theatre_exterior",
+          "musicId": "mus_gala"
+        },
+        {
+          "id": "ch01_n02",
+          "type": "dialogue",
+          "textKey": "node.ch01_n02.text",
+          "nextNodeId": "ch01_n03",
+          "backgroundId": "bg_grand_lobby",
+          "musicId": "mus_gala",
+          "effects": {
+            "addClueIds": [
+              "C02"
+            ]
+          }
+        },
+        {
+          "id": "ch01_n03",
+          "type": "dialogue",
+          "textKey": "node.ch01_n03.text",
+          "nextNodeId": "ch01_n04",
+          "speakerId": "chr_milo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch01_n04",
+          "type": "dialogue",
+          "textKey": "node.ch01_n04.text",
+          "nextNodeId": "ch01_n05",
+          "backgroundId": "bg_rotunda_display",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch01_n05",
+          "type": "dialogue",
+          "textKey": "node.ch01_n05.text",
+          "nextNodeId": "ch01_n06",
+          "speakerId": "chr_wren",
+          "expressionId": "neutral"
+        },
+        {
+          "id": "ch01_n06",
+          "type": "dialogue",
+          "textKey": "node.ch01_n06.text",
+          "nextNodeId": "ch01_n07",
+          "speakerId": "chr_theo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch01_n07",
+          "type": "dialogue",
+          "textKey": "node.ch01_n07.text",
+          "nextNodeId": "ch01_focus",
+          "speakerId": "chr_dahlia",
+          "expressionId": "amused"
+        },
+        {
+          "id": "ch01_focus",
+          "type": "choice",
+          "promptKey": "node.ch01_focus.prompt",
+          "choices": [
+            {
+              "id": "ch01_focus_wren",
+              "textKey": "choice.ch01_focus_wren",
+              "nextNodeId": "ch01_focus_wren_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_focus_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch01_focus_theo",
+              "textKey": "choice.ch01_focus_theo",
+              "nextNodeId": "ch01_focus_theo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_focus_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch01_focus_dahlia",
+              "textKey": "choice.ch01_focus_dahlia",
+              "nextNodeId": "ch01_focus_dahlia_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_focus_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch01_focus_milo",
+              "textKey": "choice.ch01_focus_milo",
+              "nextNodeId": "ch01_focus_milo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 6
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_focus_milo"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch01_focus_wren_node",
+          "type": "dialogue",
+          "textKey": "node.ch01_focus_wren_node.text",
+          "nextNodeId": "ch01_n08",
+          "speakerId": "chr_wren",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch01_focus_theo_node",
+          "type": "dialogue",
+          "textKey": "node.ch01_focus_theo_node.text",
+          "nextNodeId": "ch01_n08",
+          "speakerId": "chr_theo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch01_focus_dahlia_node",
+          "type": "dialogue",
+          "textKey": "node.ch01_focus_dahlia_node.text",
+          "nextNodeId": "ch01_n08",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch01_focus_milo_node",
+          "type": "dialogue",
+          "textKey": "node.ch01_focus_milo_node.text",
+          "nextNodeId": "ch01_n08",
+          "speakerId": "chr_milo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch01_n08",
+          "type": "dialogue",
+          "textKey": "node.ch01_n08.text",
+          "nextNodeId": "ch01_n09",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch01_n09",
+          "type": "dialogue",
+          "textKey": "node.ch01_n09.text",
+          "nextNodeId": "ch01_line",
+          "effects": {
+            "addClueIds": [
+              "C01"
+            ]
+          }
+        },
+        {
+          "id": "ch01_line",
+          "type": "choice",
+          "promptKey": "node.ch01_line.prompt",
+          "choices": [
+            {
+              "id": "ch01_line_sweet",
+              "textKey": "choice.ch01_line_sweet",
+              "nextNodeId": "ch01_team",
+              "lineType": "sweet",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 2,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_reassured_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch01_line_bold",
+              "textKey": "choice.ch01_line_bold",
+              "nextNodeId": "ch01_team",
+              "lineType": "bold",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 4,
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_challenged_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch01_line_mysterious",
+              "textKey": "choice.ch01_line_mysterious",
+              "nextNodeId": "ch01_team",
+              "lineType": "mysterious",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 1,
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_noticed_latch"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch01_team",
+          "type": "choice",
+          "promptKey": "node.ch01_team.prompt",
+          "choices": [
+            {
+              "id": "ch01_team_shared",
+              "textKey": "choice.ch01_team_shared",
+              "nextNodeId": "ch01_cliff",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_shared"
+                ]
+              }
+            },
+            {
+              "id": "ch01_team_wren",
+              "textKey": "choice.ch01_team_wren",
+              "nextNodeId": "ch01_cliff",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 3,
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 2
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 2
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 2
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_wren_lead"
+                ]
+              }
+            },
+            {
+              "id": "ch01_team_theo",
+              "textKey": "choice.ch01_team_theo",
+              "nextNodeId": "ch01_cliff",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 3,
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 2
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 2
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 2
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch01_theo_lead"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch01_cliff",
+          "type": "dialogue",
+          "textKey": "node.ch01_cliff.text",
+          "nextNodeId": "ch01_end",
+          "speakerId": "chr_wren",
+          "expressionId": "guarded"
+        },
+        {
+          "id": "ch01_end",
+          "type": "end",
+          "nextChapterId": "ch02"
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "order": 2,
+      "titleKey": "chapter.ch02.title",
+      "summaryKey": "chapter.ch02.summary",
+      "entryNodeId": "ch02_n01",
+      "nodes": [
+        {
+          "id": "ch02_n01",
+          "type": "dialogue",
+          "textKey": "node.ch02_n01.text",
+          "nextNodeId": "ch02_n02",
+          "backgroundId": "bg_rotunda_display",
+          "musicId": "mus_investigation"
+        },
+        {
+          "id": "ch02_n02",
+          "type": "dialogue",
+          "textKey": "node.ch02_n02.text",
+          "nextNodeId": "ch02_callback",
+          "speakerId": "chr_wren",
+          "expressionId": "neutral"
+        },
+        {
+          "id": "ch02_callback",
+          "type": "branch",
+          "branches": [
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.ch01_reassured_wren",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "ch02_cb_sweet"
+            },
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.ch01_noticed_latch",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "ch02_cb_mysterious"
+            }
+          ],
+          "defaultNextNodeId": "ch02_cb_default"
+        },
+        {
+          "id": "ch02_cb_sweet",
+          "type": "dialogue",
+          "textKey": "node.ch02_cb_sweet.text",
+          "nextNodeId": "ch02_n03",
+          "speakerId": "chr_wren",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch02_cb_mysterious",
+          "type": "dialogue",
+          "textKey": "node.ch02_cb_mysterious.text",
+          "nextNodeId": "ch02_n03",
+          "speakerId": "chr_wren",
+          "expressionId": "amused"
+        },
+        {
+          "id": "ch02_cb_default",
+          "type": "dialogue",
+          "textKey": "node.ch02_cb_default.text",
+          "nextNodeId": "ch02_n03",
+          "speakerId": "chr_wren",
+          "expressionId": "amused"
+        },
+        {
+          "id": "ch02_n03",
+          "type": "dialogue",
+          "textKey": "node.ch02_n03.text",
+          "nextNodeId": "ch02_n04",
+          "effects": {
+            "addClueIds": [
+              "C03"
+            ]
+          }
+        },
+        {
+          "id": "ch02_n04",
+          "type": "dialogue",
+          "textKey": "node.ch02_n04.text",
+          "nextNodeId": "ch02_n05",
+          "speakerId": "chr_wren",
+          "expressionId": "guarded",
+          "effects": {
+            "addClueIds": [
+              "C04"
+            ]
+          }
+        },
+        {
+          "id": "ch02_n05",
+          "type": "dialogue",
+          "textKey": "node.ch02_n05.text",
+          "nextNodeId": "ch02_focus",
+          "speakerId": "chr_wren",
+          "expressionId": "concerned",
+          "backgroundId": "bg_lighting_booth",
+          "musicId": "mus_suspense",
+          "effects": {
+            "addClueIds": [
+              "C05"
+            ]
+          }
+        },
+        {
+          "id": "ch02_focus",
+          "type": "choice",
+          "promptKey": "node.ch02_focus.prompt",
+          "choices": [
+            {
+              "id": "ch02_focus_wren",
+              "textKey": "choice.ch02_focus_wren",
+              "nextNodeId": "ch02_focus_wren_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_focus_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch02_focus_theo",
+              "textKey": "choice.ch02_focus_theo",
+              "nextNodeId": "ch02_focus_theo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_focus_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch02_focus_dahlia",
+              "textKey": "choice.ch02_focus_dahlia",
+              "nextNodeId": "ch02_focus_dahlia_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_focus_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch02_focus_milo",
+              "textKey": "choice.ch02_focus_milo",
+              "nextNodeId": "ch02_focus_milo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 6
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_focus_milo"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch02_focus_wren_node",
+          "type": "dialogue",
+          "textKey": "node.ch02_focus_wren_node.text",
+          "nextNodeId": "ch02_n06",
+          "speakerId": "chr_wren",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch02_focus_theo_node",
+          "type": "dialogue",
+          "textKey": "node.ch02_focus_theo_node.text",
+          "nextNodeId": "ch02_n06",
+          "speakerId": "chr_theo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch02_focus_dahlia_node",
+          "type": "dialogue",
+          "textKey": "node.ch02_focus_dahlia_node.text",
+          "nextNodeId": "ch02_n06",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch02_focus_milo_node",
+          "type": "dialogue",
+          "textKey": "node.ch02_focus_milo_node.text",
+          "nextNodeId": "ch02_n06",
+          "speakerId": "chr_milo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch02_n06",
+          "type": "dialogue",
+          "textKey": "node.ch02_n06.text",
+          "nextNodeId": "ch02_line",
+          "speakerId": "chr_milo",
+          "expressionId": "warm",
+          "backgroundId": "bg_grand_lobby",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch02_line",
+          "type": "choice",
+          "promptKey": "node.ch02_line.prompt",
+          "choices": [
+            {
+              "id": "ch02_line_sweet",
+              "textKey": "choice.ch02_line_sweet",
+              "nextNodeId": "ch02_team",
+              "lineType": "sweet",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 2,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_reassured_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch02_line_bold",
+              "textKey": "choice.ch02_line_bold",
+              "nextNodeId": "ch02_team",
+              "lineType": "bold",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 4,
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_challenged_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch02_line_mysterious",
+              "textKey": "choice.ch02_line_mysterious",
+              "nextNodeId": "ch02_team",
+              "lineType": "mysterious",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 1,
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_noticed_theo"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch02_team",
+          "type": "choice",
+          "promptKey": "node.ch02_team.prompt",
+          "choices": [
+            {
+              "id": "ch02_team_shared",
+              "textKey": "choice.ch02_team_shared",
+              "nextNodeId": "ch02_cliff",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_shared"
+                ]
+              }
+            },
+            {
+              "id": "ch02_team_milo",
+              "textKey": "choice.ch02_team_milo",
+              "nextNodeId": "ch02_cliff",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 7
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch02_milo_private"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch02_cliff",
+          "type": "dialogue",
+          "textKey": "node.ch02_cliff.text",
+          "nextNodeId": "ch02_end",
+          "speakerId": "chr_wren",
+          "expressionId": "guarded"
+        },
+        {
+          "id": "ch02_end",
+          "type": "end",
+          "nextChapterId": "ch03"
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "order": 3,
+      "titleKey": "chapter.ch03.title",
+      "summaryKey": "chapter.ch03.summary",
+      "entryNodeId": "ch03_n01",
+      "nodes": [
+        {
+          "id": "ch03_n01",
+          "type": "dialogue",
+          "textKey": "node.ch03_n01.text",
+          "nextNodeId": "ch03_n02",
+          "backgroundId": "bg_green_room",
+          "musicId": "mus_investigation",
+          "effects": {
+            "addClueIds": [
+              "C06",
+              "C07"
+            ]
+          }
+        },
+        {
+          "id": "ch03_n02",
+          "type": "dialogue",
+          "textKey": "node.ch03_n02.text",
+          "nextNodeId": "ch03_focus",
+          "speakerId": "chr_wren",
+          "expressionId": "neutral"
+        },
+        {
+          "id": "ch03_focus",
+          "type": "choice",
+          "promptKey": "node.ch03_focus.prompt",
+          "choices": [
+            {
+              "id": "ch03_focus_wren",
+              "textKey": "choice.ch03_focus_wren",
+              "nextNodeId": "ch03_focus_wren_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_focus_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch03_focus_theo",
+              "textKey": "choice.ch03_focus_theo",
+              "nextNodeId": "ch03_focus_theo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_focus_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch03_focus_dahlia",
+              "textKey": "choice.ch03_focus_dahlia",
+              "nextNodeId": "ch03_focus_dahlia_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_focus_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch03_focus_milo",
+              "textKey": "choice.ch03_focus_milo",
+              "nextNodeId": "ch03_focus_milo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 6
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_focus_milo"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch03_focus_wren_node",
+          "type": "dialogue",
+          "textKey": "node.ch03_focus_wren_node.text",
+          "nextNodeId": "ch03_timed",
+          "speakerId": "chr_wren",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch03_focus_theo_node",
+          "type": "dialogue",
+          "textKey": "node.ch03_focus_theo_node.text",
+          "nextNodeId": "ch03_timed",
+          "speakerId": "chr_theo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch03_focus_dahlia_node",
+          "type": "dialogue",
+          "textKey": "node.ch03_focus_dahlia_node.text",
+          "nextNodeId": "ch03_timed",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch03_focus_milo_node",
+          "type": "dialogue",
+          "textKey": "node.ch03_focus_milo_node.text",
+          "nextNodeId": "ch03_timed",
+          "speakerId": "chr_milo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch03_timed",
+          "type": "choice",
+          "promptKey": "node.ch03_timed.prompt",
+          "choices": [
+            {
+              "id": "ch03_timed_press",
+              "textKey": "choice.ch03_timed_press",
+              "nextNodeId": "ch03_n03",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "trust": -1
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ch03_timed_wait",
+              "textKey": "choice.ch03_timed_wait",
+              "nextNodeId": "ch03_n03",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 2
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch03_n03",
+          "type": "dialogue",
+          "textKey": "node.ch03_n03.text",
+          "nextNodeId": "ch03_line",
+          "speakerId": "chr_dahlia",
+          "expressionId": "neutral"
+        },
+        {
+          "id": "ch03_line",
+          "type": "choice",
+          "promptKey": "node.ch03_line.prompt",
+          "choices": [
+            {
+              "id": "ch03_line_sweet",
+              "textKey": "choice.ch03_line_sweet",
+              "nextNodeId": "ch03_observe",
+              "lineType": "sweet",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 2,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_heard_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch03_line_bold",
+              "textKey": "choice.ch03_line_bold",
+              "nextNodeId": "ch03_observe",
+              "lineType": "bold",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 4,
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_challenged_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch03_line_mysterious",
+              "textKey": "choice.ch03_line_mysterious",
+              "nextNodeId": "ch03_observe",
+              "lineType": "mysterious",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 1,
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_noticed_dahlia"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch03_observe",
+          "type": "choice",
+          "promptKey": "node.ch03_observe.prompt",
+          "choices": [
+            {
+              "id": "ch03_observe_look",
+              "textKey": "choice.ch03_observe_look",
+              "nextNodeId": "ch03_team",
+              "effects": {
+                "addClueIds": [
+                  "C08"
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_saw_headline"
+                ]
+              }
+            },
+            {
+              "id": "ch03_observe_privacy",
+              "textKey": "choice.ch03_observe_privacy",
+              "nextNodeId": "ch03_team",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 2
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch03_team",
+          "type": "choice",
+          "promptKey": "node.ch03_team.prompt",
+          "choices": [
+            {
+              "id": "ch03_team_shared",
+              "textKey": "choice.ch03_team_shared",
+              "nextNodeId": "ch03_cliff",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_shared"
+                ]
+              }
+            },
+            {
+              "id": "ch03_team_wren",
+              "textKey": "choice.ch03_team_wren",
+              "nextNodeId": "ch03_cliff",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 2,
+                    "trust": 6
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch03_wren_private"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch03_cliff",
+          "type": "dialogue",
+          "textKey": "node.ch03_cliff.text",
+          "nextNodeId": "ch03_end",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch03_end",
+          "type": "end",
+          "nextChapterId": "ch04"
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "order": 4,
+      "titleKey": "chapter.ch04.title",
+      "summaryKey": "chapter.ch04.summary",
+      "entryNodeId": "ch04_n01",
+      "nodes": [
+        {
+          "id": "ch04_n01",
+          "type": "dialogue",
+          "textKey": "node.ch04_n01.text",
+          "nextNodeId": "ch04_callback",
+          "backgroundId": "bg_green_room",
+          "musicId": "mus_suspense",
+          "effects": {
+            "addClueIds": [
+              "C09",
+              "C10"
+            ]
+          }
+        },
+        {
+          "id": "ch04_callback",
+          "type": "branch",
+          "branches": [
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.ch03_heard_dahlia",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "ch04_cb_heard"
+            },
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.ch03_noticed_dahlia",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "ch04_cb_noticed"
+            }
+          ],
+          "defaultNextNodeId": "ch04_cb_default"
+        },
+        {
+          "id": "ch04_cb_heard",
+          "type": "dialogue",
+          "textKey": "node.ch04_cb_heard.text",
+          "nextNodeId": "ch04_focus",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch04_cb_noticed",
+          "type": "dialogue",
+          "textKey": "node.ch04_cb_noticed.text",
+          "nextNodeId": "ch04_focus",
+          "speakerId": "chr_dahlia",
+          "expressionId": "vulnerable"
+        },
+        {
+          "id": "ch04_cb_default",
+          "type": "dialogue",
+          "textKey": "node.ch04_cb_default.text",
+          "nextNodeId": "ch04_focus",
+          "speakerId": "chr_dahlia",
+          "expressionId": "guarded"
+        },
+        {
+          "id": "ch04_focus",
+          "type": "choice",
+          "promptKey": "node.ch04_focus.prompt",
+          "choices": [
+            {
+              "id": "ch04_focus_wren",
+              "textKey": "choice.ch04_focus_wren",
+              "nextNodeId": "ch04_focus_wren_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_focus_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch04_focus_theo",
+              "textKey": "choice.ch04_focus_theo",
+              "nextNodeId": "ch04_focus_theo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_focus_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch04_focus_dahlia",
+              "textKey": "choice.ch04_focus_dahlia",
+              "nextNodeId": "ch04_focus_dahlia_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_focus_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch04_focus_milo",
+              "textKey": "choice.ch04_focus_milo",
+              "nextNodeId": "ch04_focus_milo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 6
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_focus_milo"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch04_focus_wren_node",
+          "type": "dialogue",
+          "textKey": "node.ch04_focus_wren_node.text",
+          "nextNodeId": "ch04_n02",
+          "speakerId": "chr_wren",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch04_focus_theo_node",
+          "type": "dialogue",
+          "textKey": "node.ch04_focus_theo_node.text",
+          "nextNodeId": "ch04_n02",
+          "speakerId": "chr_theo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch04_focus_dahlia_node",
+          "type": "dialogue",
+          "textKey": "node.ch04_focus_dahlia_node.text",
+          "nextNodeId": "ch04_n02",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch04_focus_milo_node",
+          "type": "dialogue",
+          "textKey": "node.ch04_focus_milo_node.text",
+          "nextNodeId": "ch04_n02",
+          "speakerId": "chr_milo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch04_n02",
+          "type": "dialogue",
+          "textKey": "node.ch04_n02.text",
+          "nextNodeId": "ch04_observe",
+          "speakerId": "chr_theo",
+          "expressionId": "vulnerable"
+        },
+        {
+          "id": "ch04_observe",
+          "type": "choice",
+          "promptKey": "node.ch04_observe.prompt",
+          "choices": [
+            {
+              "id": "ch04_observe_take",
+              "textKey": "choice.ch04_observe_take",
+              "nextNodeId": "ch04_line",
+              "effects": {
+                "addClueIds": [
+                  "C11"
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_read_letter"
+                ]
+              }
+            },
+            {
+              "id": "ch04_observe_return",
+              "textKey": "choice.ch04_observe_return",
+              "nextNodeId": "ch04_line",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 2
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch04_line",
+          "type": "choice",
+          "promptKey": "node.ch04_line.prompt",
+          "choices": [
+            {
+              "id": "ch04_line_sweet",
+              "textKey": "choice.ch04_line_sweet",
+              "nextNodeId": "ch04_team",
+              "lineType": "sweet",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 2,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_trusted_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch04_line_bold",
+              "textKey": "choice.ch04_line_bold",
+              "nextNodeId": "ch04_team",
+              "lineType": "bold",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 4,
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_challenged_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch04_line_mysterious",
+              "textKey": "choice.ch04_line_mysterious",
+              "nextNodeId": "ch04_team",
+              "lineType": "mysterious",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 1,
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_noticed_theo"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch04_team",
+          "type": "choice",
+          "promptKey": "node.ch04_team.prompt",
+          "choices": [
+            {
+              "id": "ch04_team_shared",
+              "textKey": "choice.ch04_team_shared",
+              "nextNodeId": "ch04_n04",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_shared"
+                ]
+              }
+            },
+            {
+              "id": "ch04_team_dahlia",
+              "textKey": "choice.ch04_team_dahlia",
+              "nextNodeId": "ch04_n04",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 3,
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch04_dahlia_private"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch04_n04",
+          "type": "dialogue",
+          "textKey": "node.ch04_n04.text",
+          "nextNodeId": "ch04_cliff",
+          "speakerId": "chr_theo",
+          "expressionId": "guarded"
+        },
+        {
+          "id": "ch04_cliff",
+          "type": "dialogue",
+          "textKey": "node.ch04_cliff.text",
+          "nextNodeId": "ch04_end",
+          "speakerId": "chr_dahlia",
+          "expressionId": "vulnerable"
+        },
+        {
+          "id": "ch04_end",
+          "type": "end",
+          "nextChapterId": "ch05"
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "order": 5,
+      "titleKey": "chapter.ch05.title",
+      "summaryKey": "chapter.ch05.summary",
+      "entryNodeId": "ch05_n01",
+      "nodes": [
+        {
+          "id": "ch05_n01",
+          "type": "dialogue",
+          "textKey": "node.ch05_n01.text",
+          "nextNodeId": "ch05_n02",
+          "backgroundId": "bg_ballroom_masquerade",
+          "musicId": "mus_masquerade"
+        },
+        {
+          "id": "ch05_n02",
+          "type": "dialogue",
+          "textKey": "node.ch05_n02.text",
+          "nextNodeId": "ch05_observe",
+          "speakerId": "chr_wren",
+          "expressionId": "vulnerable",
+          "musicId": "mus_romance",
+          "effects": {
+            "addClueIds": [
+              "C12"
+            ]
+          }
+        },
+        {
+          "id": "ch05_observe",
+          "type": "choice",
+          "promptKey": "node.ch05_observe.prompt",
+          "choices": [
+            {
+              "id": "ch05_observe_stop",
+              "textKey": "choice.ch05_observe_stop",
+              "nextNodeId": "ch05_dance",
+              "effects": {
+                "addClueIds": [
+                  "C14"
+                ],
+                "setMemoryFlags": [
+                  "flag.ch05_saw_portrait"
+                ]
+              }
+            },
+            {
+              "id": "ch05_observe_pass",
+              "textKey": "choice.ch05_observe_pass",
+              "nextNodeId": "ch05_dance"
+            }
+          ]
+        },
+        {
+          "id": "ch05_dance",
+          "type": "choice",
+          "promptKey": "node.ch05_dance.prompt",
+          "choices": [
+            {
+              "id": "ch05_dance_wren",
+              "textKey": "choice.ch05_dance_wren",
+              "nextNodeId": "ch05_dance_wren_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 5,
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch05_danced_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch05_dance_theo",
+              "textKey": "choice.ch05_dance_theo",
+              "nextNodeId": "ch05_dance_theo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 5,
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch05_danced_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch05_dance_dahlia",
+              "textKey": "choice.ch05_dance_dahlia",
+              "nextNodeId": "ch05_dance_dahlia_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 5,
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch05_danced_dahlia"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch05_dance_wren_node",
+          "type": "dialogue",
+          "textKey": "node.ch05_dance_wren_node.text",
+          "nextNodeId": "ch05_n03",
+          "speakerId": "chr_wren",
+          "expressionId": "warm",
+          "musicId": "mus_romance"
+        },
+        {
+          "id": "ch05_dance_theo_node",
+          "type": "dialogue",
+          "textKey": "node.ch05_dance_theo_node.text",
+          "nextNodeId": "ch05_n03",
+          "speakerId": "chr_theo",
+          "expressionId": "warm",
+          "musicId": "mus_romance"
+        },
+        {
+          "id": "ch05_dance_dahlia_node",
+          "type": "dialogue",
+          "textKey": "node.ch05_dance_dahlia_node.text",
+          "nextNodeId": "ch05_n03",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm",
+          "musicId": "mus_romance"
+        },
+        {
+          "id": "ch05_n03",
+          "type": "dialogue",
+          "textKey": "node.ch05_n03.text",
+          "nextNodeId": "ch05_line",
+          "musicId": "mus_investigation",
+          "effects": {
+            "addClueIds": [
+              "C13"
+            ]
+          }
+        },
+        {
+          "id": "ch05_line",
+          "type": "choice",
+          "promptKey": "node.ch05_line.prompt",
+          "choices": [
+            {
+              "id": "ch05_line_sweet",
+              "textKey": "choice.ch05_line_sweet",
+              "nextNodeId": "ch05_cliff",
+              "lineType": "sweet",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 2,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch05_stayed_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch05_line_bold",
+              "textKey": "choice.ch05_line_bold",
+              "nextNodeId": "ch05_cliff",
+              "lineType": "bold",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 4,
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch05_challenged_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch05_line_mysterious",
+              "textKey": "choice.ch05_line_mysterious",
+              "nextNodeId": "ch05_cliff",
+              "lineType": "mysterious",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 1,
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch05_noticed_wren"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch05_cliff",
+          "type": "dialogue",
+          "textKey": "node.ch05_cliff.text",
+          "nextNodeId": "ch05_end",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch05_end",
+          "type": "end",
+          "nextChapterId": "ch06"
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "order": 6,
+      "titleKey": "chapter.ch06.title",
+      "summaryKey": "chapter.ch06.summary",
+      "entryNodeId": "ch06_n01",
+      "nodes": [
+        {
+          "id": "ch06_n01",
+          "type": "dialogue",
+          "textKey": "node.ch06_n01.text",
+          "nextNodeId": "ch06_theo",
+          "backgroundId": "bg_ballroom_masquerade",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch06_theo",
+          "type": "choice",
+          "promptKey": "node.ch06_theo.prompt",
+          "choices": [
+            {
+              "id": "ch06_theo_stand",
+              "textKey": "choice.ch06_theo_stand",
+              "nextNodeId": "ch06_theo_cb",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 5,
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_stood_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch06_theo_neutral",
+              "textKey": "choice.ch06_theo_neutral",
+              "nextNodeId": "ch06_theo_cb",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 2
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 2
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": -2
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_stayed_neutral"
+                ]
+              }
+            },
+            {
+              "id": "ch06_theo_crowd",
+              "textKey": "choice.ch06_theo_crowd",
+              "nextNodeId": "ch06_theo_cb",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": -2,
+                    "trust": -4
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 2
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": -1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_sided_crowd"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch06_theo_cb",
+          "type": "branch",
+          "branches": [
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.ch06_stood_theo",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "ch06_theo_cb_stand"
+            }
+          ],
+          "defaultNextNodeId": "ch06_theo_cb_default"
+        },
+        {
+          "id": "ch06_theo_cb_stand",
+          "type": "dialogue",
+          "textKey": "node.ch06_theo_cb_stand.text",
+          "nextNodeId": "ch06_focus",
+          "speakerId": "chr_theo",
+          "expressionId": "vulnerable"
+        },
+        {
+          "id": "ch06_theo_cb_default",
+          "type": "dialogue",
+          "textKey": "node.ch06_theo_cb_default.text",
+          "nextNodeId": "ch06_focus",
+          "speakerId": "chr_theo",
+          "expressionId": "guarded"
+        },
+        {
+          "id": "ch06_focus",
+          "type": "choice",
+          "promptKey": "node.ch06_focus.prompt",
+          "choices": [
+            {
+              "id": "ch06_focus_wren",
+              "textKey": "choice.ch06_focus_wren",
+              "nextNodeId": "ch06_focus_wren_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_focus_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch06_focus_theo",
+              "textKey": "choice.ch06_focus_theo",
+              "nextNodeId": "ch06_focus_theo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_focus_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch06_focus_dahlia",
+              "textKey": "choice.ch06_focus_dahlia",
+              "nextNodeId": "ch06_focus_dahlia_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_focus_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch06_focus_milo",
+              "textKey": "choice.ch06_focus_milo",
+              "nextNodeId": "ch06_focus_milo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 6
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_focus_milo"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch06_focus_wren_node",
+          "type": "dialogue",
+          "textKey": "node.ch06_focus_wren_node.text",
+          "nextNodeId": "ch06_n04",
+          "speakerId": "chr_wren",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch06_focus_theo_node",
+          "type": "dialogue",
+          "textKey": "node.ch06_focus_theo_node.text",
+          "nextNodeId": "ch06_n04",
+          "speakerId": "chr_theo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch06_focus_dahlia_node",
+          "type": "dialogue",
+          "textKey": "node.ch06_focus_dahlia_node.text",
+          "nextNodeId": "ch06_n04",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch06_focus_milo_node",
+          "type": "dialogue",
+          "textKey": "node.ch06_focus_milo_node.text",
+          "nextNodeId": "ch06_n04",
+          "speakerId": "chr_milo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch06_n04",
+          "type": "dialogue",
+          "textKey": "node.ch06_n04.text",
+          "nextNodeId": "ch06_dahlia",
+          "speakerId": "chr_dahlia",
+          "expressionId": "vulnerable",
+          "backgroundId": "bg_green_room",
+          "musicId": "mus_romance",
+          "effects": {
+            "addClueIds": [
+              "C16"
+            ]
+          }
+        },
+        {
+          "id": "ch06_dahlia",
+          "type": "choice",
+          "promptKey": "node.ch06_dahlia.prompt",
+          "choices": [
+            {
+              "id": "ch06_dahlia_promise",
+              "textKey": "choice.ch06_dahlia_promise",
+              "nextNodeId": "ch06_line",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 5,
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 3
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_protected_source"
+                ]
+              }
+            },
+            {
+              "id": "ch06_dahlia_press",
+              "textKey": "choice.ch06_dahlia_press",
+              "nextNodeId": "ch06_line",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": -2
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 2
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_pressed_source"
+                ]
+              }
+            },
+            {
+              "id": "ch06_dahlia_quiet",
+              "textKey": "choice.ch06_dahlia_quiet",
+              "nextNodeId": "ch06_line",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_respected_dahlia"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch06_line",
+          "type": "choice",
+          "promptKey": "node.ch06_line.prompt",
+          "choices": [
+            {
+              "id": "ch06_line_sweet",
+              "textKey": "choice.ch06_line_sweet",
+              "nextNodeId": "ch06_observe",
+              "lineType": "sweet",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 2,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_trusted_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch06_line_bold",
+              "textKey": "choice.ch06_line_bold",
+              "nextNodeId": "ch06_observe",
+              "lineType": "bold",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 4,
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_challenged_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch06_line_mysterious",
+              "textKey": "choice.ch06_line_mysterious",
+              "nextNodeId": "ch06_observe",
+              "lineType": "mysterious",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 1,
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_noticed_dahlia"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch06_observe",
+          "type": "choice",
+          "promptKey": "node.ch06_observe.prompt",
+          "choices": [
+            {
+              "id": "ch06_observe_ask",
+              "textKey": "choice.ch06_observe_ask",
+              "nextNodeId": "ch06_n05",
+              "effects": {
+                "addClueIds": [
+                  "C17"
+                ],
+                "setMemoryFlags": [
+                  "flag.ch06_asked_envelope"
+                ]
+              }
+            },
+            {
+              "id": "ch06_observe_nopry",
+              "textKey": "choice.ch06_observe_nopry",
+              "nextNodeId": "ch06_n05",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 2
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch06_n05",
+          "type": "dialogue",
+          "textKey": "node.ch06_n05.text",
+          "nextNodeId": "ch06_cliff",
+          "backgroundId": "bg_lighting_booth",
+          "musicId": "mus_suspense",
+          "effects": {
+            "addClueIds": [
+              "C15"
+            ]
+          }
+        },
+        {
+          "id": "ch06_cliff",
+          "type": "dialogue",
+          "textKey": "node.ch06_cliff.text",
+          "nextNodeId": "ch06_end",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch06_end",
+          "type": "end",
+          "nextChapterId": "ch07"
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "order": 7,
+      "titleKey": "chapter.ch07.title",
+      "summaryKey": "chapter.ch07.summary",
+      "entryNodeId": "ch07_n01",
+      "nodes": [
+        {
+          "id": "ch07_n01",
+          "type": "dialogue",
+          "textKey": "node.ch07_n01.text",
+          "nextNodeId": "ch07_observe",
+          "backgroundId": "bg_service_corridor",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch07_observe",
+          "type": "choice",
+          "promptKey": "node.ch07_observe.prompt",
+          "choices": [
+            {
+              "id": "ch07_observe_read",
+              "textKey": "choice.ch07_observe_read",
+              "nextNodeId": "ch07_focus",
+              "effects": {
+                "addClueIds": [
+                  "C18"
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_read_note"
+                ]
+              }
+            },
+            {
+              "id": "ch07_observe_leave",
+              "textKey": "choice.ch07_observe_leave",
+              "nextNodeId": "ch07_focus",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 2
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch07_focus",
+          "type": "choice",
+          "promptKey": "node.ch07_focus.prompt",
+          "choices": [
+            {
+              "id": "ch07_focus_wren",
+              "textKey": "choice.ch07_focus_wren",
+              "nextNodeId": "ch07_focus_wren_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_focus_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch07_focus_theo",
+              "textKey": "choice.ch07_focus_theo",
+              "nextNodeId": "ch07_focus_theo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_theo",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_focus_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch07_focus_dahlia",
+              "textKey": "choice.ch07_focus_dahlia",
+              "nextNodeId": "ch07_focus_dahlia_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_dahlia",
+                    "romance": 6,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_focus_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch07_focus_milo",
+              "textKey": "choice.ch07_focus_milo",
+              "nextNodeId": "ch07_focus_milo_node",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 6
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_focus_milo"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch07_focus_wren_node",
+          "type": "dialogue",
+          "textKey": "node.ch07_focus_wren_node.text",
+          "nextNodeId": "ch07_callback",
+          "speakerId": "chr_wren",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch07_focus_theo_node",
+          "type": "dialogue",
+          "textKey": "node.ch07_focus_theo_node.text",
+          "nextNodeId": "ch07_callback",
+          "speakerId": "chr_theo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch07_focus_dahlia_node",
+          "type": "dialogue",
+          "textKey": "node.ch07_focus_dahlia_node.text",
+          "nextNodeId": "ch07_callback",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch07_focus_milo_node",
+          "type": "dialogue",
+          "textKey": "node.ch07_focus_milo_node.text",
+          "nextNodeId": "ch07_callback",
+          "speakerId": "chr_milo",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch07_callback",
+          "type": "branch",
+          "branches": [
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.ch05_stayed_wren",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "ch07_cb_wren"
+            }
+          ],
+          "defaultNextNodeId": "ch07_cb_default"
+        },
+        {
+          "id": "ch07_cb_wren",
+          "type": "dialogue",
+          "textKey": "node.ch07_cb_wren.text",
+          "nextNodeId": "ch07_line",
+          "speakerId": "chr_wren",
+          "expressionId": "warm"
+        },
+        {
+          "id": "ch07_cb_default",
+          "type": "dialogue",
+          "textKey": "node.ch07_cb_default.text",
+          "nextNodeId": "ch07_line",
+          "speakerId": "chr_wren",
+          "expressionId": "neutral"
+        },
+        {
+          "id": "ch07_line",
+          "type": "choice",
+          "promptKey": "node.ch07_line.prompt",
+          "choices": [
+            {
+              "id": "ch07_line_sweet",
+              "textKey": "choice.ch07_line_sweet",
+              "nextNodeId": "ch07_team",
+              "lineType": "sweet",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 2,
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_reassured_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch07_line_bold",
+              "textKey": "choice.ch07_line_bold",
+              "nextNodeId": "ch07_team",
+              "lineType": "bold",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 4,
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_challenged_wren"
+                ]
+              }
+            },
+            {
+              "id": "ch07_line_mysterious",
+              "textKey": "choice.ch07_line_mysterious",
+              "nextNodeId": "ch07_team",
+              "lineType": "mysterious",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 1,
+                    "trust": 3
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_noticed_wren"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch07_team",
+          "type": "choice",
+          "promptKey": "node.ch07_team.prompt",
+          "choices": [
+            {
+              "id": "ch07_team_shared",
+              "textKey": "choice.ch07_team_shared",
+              "nextNodeId": "ch07_board_gate",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_shared"
+                ]
+              }
+            },
+            {
+              "id": "ch07_team_wren",
+              "textKey": "choice.ch07_team_wren",
+              "nextNodeId": "ch07_board_gate",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_wren",
+                    "romance": 3,
+                    "trust": 4
+                  },
+                  {
+                    "characterId": "chr_theo",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_dahlia",
+                    "trust": 1
+                  },
+                  {
+                    "characterId": "chr_milo",
+                    "trust": 1
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.ch07_wren_private"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch07_board_gate",
+          "type": "branch",
+          "branches": [
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.ch07.d4_solved",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "ch07_accuse"
+            }
+          ],
+          "defaultNextNodeId": "ch07_board_reminder"
+        },
+        {
+          "id": "ch07_board_reminder",
+          "type": "dialogue",
+          "textKey": "node.ch07_board_reminder.text",
+          "nextNodeId": "ch07_board_gate",
+          "speakerId": "protagonist",
+          "expressionId": "neutral"
+        },
+        {
+          "id": "ch07_accuse",
+          "type": "choice",
+          "promptKey": "node.ch07_accuse.prompt",
+          "choices": [
+            {
+              "id": "ch07_accuse_theo",
+              "textKey": "choice.ch07_accuse_theo",
+              "nextNodeId": "ch07_cliff",
+              "effects": {
+                "setMemoryFlags": [
+                  "flag.ch07_accused_theo"
+                ]
+              }
+            },
+            {
+              "id": "ch07_accuse_dahlia",
+              "textKey": "choice.ch07_accuse_dahlia",
+              "nextNodeId": "ch07_cliff",
+              "effects": {
+                "setMemoryFlags": [
+                  "flag.ch07_accused_dahlia"
+                ]
+              }
+            },
+            {
+              "id": "ch07_accuse_milo",
+              "textKey": "choice.ch07_accuse_milo",
+              "nextNodeId": "ch07_cliff",
+              "effects": {
+                "setMemoryFlags": [
+                  "flag.ch07_accused_milo"
+                ]
+              }
+            }
+          ],
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch07_cliff",
+          "type": "dialogue",
+          "textKey": "node.ch07_cliff.text",
+          "nextNodeId": "ch07_end",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch07_end",
+          "type": "end",
+          "nextChapterId": "ch08"
+        }
+      ]
+    },
+    {
+      "id": "ch08",
+      "order": 8,
+      "titleKey": "chapter.ch08.title",
+      "summaryKey": "chapter.ch08.summary",
+      "entryNodeId": "ch08_open",
+      "nodes": [
+        {
+          "id": "ch08_open",
+          "type": "branch",
+          "branches": [
+            {
+              "when": [
+                {
+                  "type": "memoryFlag",
+                  "flag": "flag.ch07_accused_milo",
+                  "equals": true
+                }
+              ],
+              "nextNodeId": "ch08_n01"
+            }
+          ],
+          "defaultNextNodeId": "ch08_wrong_n01"
+        },
+        {
+          "id": "ch08_n01",
+          "type": "dialogue",
+          "textKey": "node.ch08_n01.text",
+          "nextNodeId": "ch08_n02",
+          "backgroundId": "bg_prompt_desk",
+          "musicId": "mus_ending"
+        },
+        {
+          "id": "ch08_n02",
+          "type": "dialogue",
+          "textKey": "node.ch08_n02.text",
+          "nextNodeId": "ch08_n03",
+          "speakerId": "chr_milo",
+          "expressionId": "vulnerable"
+        },
+        {
+          "id": "ch08_n03",
+          "type": "dialogue",
+          "textKey": "node.ch08_n03.text",
+          "nextNodeId": "ch08_heart",
+          "speakerId": "chr_wren",
+          "expressionId": "warm",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_ending"
+        },
+        {
+          "id": "ch08_heart",
+          "type": "choice",
+          "promptKey": "node.ch08_heart.prompt",
+          "choices": [
+            {
+              "id": "ch08_choose_wren",
+              "textKey": "choice.ch08_choose_wren",
+              "nextNodeId": "ch08_epilogue_wren",
+              "conditions": [
+                {
+                  "type": "stat",
+                  "characterId": "chr_wren",
+                  "stat": "romance",
+                  "op": "gte",
+                  "value": 60
+                },
+                {
+                  "type": "stat",
+                  "characterId": "chr_wren",
+                  "stat": "trust",
+                  "op": "gte",
+                  "value": 50
+                }
+              ]
+            },
+            {
+              "id": "ch08_choose_theo",
+              "textKey": "choice.ch08_choose_theo",
+              "nextNodeId": "ch08_epilogue_theo",
+              "conditions": [
+                {
+                  "type": "stat",
+                  "characterId": "chr_theo",
+                  "stat": "romance",
+                  "op": "gte",
+                  "value": 60
+                },
+                {
+                  "type": "stat",
+                  "characterId": "chr_theo",
+                  "stat": "trust",
+                  "op": "gte",
+                  "value": 50
+                }
+              ]
+            },
+            {
+              "id": "ch08_choose_dahlia",
+              "textKey": "choice.ch08_choose_dahlia",
+              "nextNodeId": "ch08_epilogue_dahlia",
+              "conditions": [
+                {
+                  "type": "stat",
+                  "characterId": "chr_dahlia",
+                  "stat": "romance",
+                  "op": "gte",
+                  "value": 60
+                },
+                {
+                  "type": "stat",
+                  "characterId": "chr_dahlia",
+                  "stat": "trust",
+                  "op": "gte",
+                  "value": 50
+                }
+              ]
+            },
+            {
+              "id": "ch08_choose_company",
+              "textKey": "choice.ch08_choose_company",
+              "nextNodeId": "ch08_epilogue_company"
+            },
+            {
+              "id": "ch08_choose_final",
+              "textKey": "choice.ch08_choose_final",
+              "nextNodeId": "ch08_epilogue_final",
+              "conditions": [
+                {
+                  "type": "hasClue",
+                  "clueId": "C08"
+                },
+                {
+                  "type": "hasClue",
+                  "clueId": "C11"
+                },
+                {
+                  "type": "hasClue",
+                  "clueId": "C14"
+                },
+                {
+                  "type": "hasClue",
+                  "clueId": "C17"
+                },
+                {
+                  "type": "hasClue",
+                  "clueId": "C18"
+                },
+                {
+                  "type": "stat",
+                  "characterId": "chr_wren",
+                  "stat": "trust",
+                  "op": "gte",
+                  "value": 60
+                },
+                {
+                  "type": "stat",
+                  "characterId": "chr_theo",
+                  "stat": "trust",
+                  "op": "gte",
+                  "value": 60
+                },
+                {
+                  "type": "stat",
+                  "characterId": "chr_dahlia",
+                  "stat": "trust",
+                  "op": "gte",
+                  "value": 60
+                },
+                {
+                  "type": "stat",
+                  "characterId": "chr_milo",
+                  "stat": "trust",
+                  "op": "gte",
+                  "value": 60
+                }
+              ]
+            }
+          ],
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_ending"
+        },
+        {
+          "id": "ch08_epilogue_wren",
+          "type": "dialogue",
+          "textKey": "node.ch08_epilogue_wren.text",
+          "nextNodeId": "ch08_stinger_e1",
+          "speakerId": "chr_wren",
+          "expressionId": "warm",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_romance"
+        },
+        {
+          "id": "ch08_epilogue_theo",
+          "type": "dialogue",
+          "textKey": "node.ch08_epilogue_theo.text",
+          "nextNodeId": "ch08_stinger_e2",
+          "speakerId": "chr_theo",
+          "expressionId": "warm",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_romance"
+        },
+        {
+          "id": "ch08_epilogue_dahlia",
+          "type": "dialogue",
+          "textKey": "node.ch08_epilogue_dahlia.text",
+          "nextNodeId": "ch08_stinger_e3",
+          "speakerId": "chr_dahlia",
+          "expressionId": "warm",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_romance"
+        },
+        {
+          "id": "ch08_epilogue_company",
+          "type": "dialogue",
+          "textKey": "node.ch08_epilogue_company.text",
+          "nextNodeId": "ch08_stinger_e4",
+          "speakerId": "chr_milo",
+          "expressionId": "warm",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_romance"
+        },
+        {
+          "id": "ch08_epilogue_final",
+          "type": "dialogue",
+          "textKey": "node.ch08_epilogue_final.text",
+          "nextNodeId": "ch08_stinger_e6",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_ending"
+        },
+        {
+          "id": "ch08_stinger_e1",
+          "type": "dialogue",
+          "textKey": "node.ch08_stinger.text",
+          "nextNodeId": "ch08_end_e1",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch08_stinger_e2",
+          "type": "dialogue",
+          "textKey": "node.ch08_stinger.text",
+          "nextNodeId": "ch08_end_e2",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch08_stinger_e3",
+          "type": "dialogue",
+          "textKey": "node.ch08_stinger.text",
+          "nextNodeId": "ch08_end_e3",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch08_stinger_e4",
+          "type": "dialogue",
+          "textKey": "node.ch08_stinger.text",
+          "nextNodeId": "ch08_end_e4",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch08_stinger_e6",
+          "type": "dialogue",
+          "textKey": "node.ch08_stinger.text",
+          "nextNodeId": "ch08_end_e6",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch08_wrong_n01",
+          "type": "dialogue",
+          "textKey": "node.ch08_wrong_n01.text",
+          "nextNodeId": "ch08_wrong_n02",
+          "backgroundId": "bg_main_stage",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch08_wrong_n02",
+          "type": "dialogue",
+          "textKey": "node.ch08_wrong_n02.text",
+          "nextNodeId": "ch08_wrong_stinger",
+          "backgroundId": "bg_service_corridor",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch08_wrong_stinger",
+          "type": "dialogue",
+          "textKey": "node.ch08_stinger_e5.text",
+          "nextNodeId": "ch08_end_e5",
+          "backgroundId": "bg_theatre_exterior",
+          "musicId": "mus_suspense"
+        },
+        {
+          "id": "ch08_end_e1",
+          "type": "end",
+          "endingId": "E1"
+        },
+        {
+          "id": "ch08_end_e2",
+          "type": "end",
+          "endingId": "E2"
+        },
+        {
+          "id": "ch08_end_e3",
+          "type": "end",
+          "endingId": "E3"
+        },
+        {
+          "id": "ch08_end_e4",
+          "type": "end",
+          "endingId": "E4"
+        },
+        {
+          "id": "ch08_end_e5",
+          "type": "end",
+          "endingId": "E5"
+        },
+        {
+          "id": "ch08_end_e6",
+          "type": "end",
+          "endingId": "E6"
+        }
+      ]
+    }
+  ]
+}

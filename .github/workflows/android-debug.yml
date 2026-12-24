@@ -1,0 +1,130 @@
+name: Android Debug APK
+
+# Builds the Android debug APK on push to main or on manual dispatch.
+# This workflow is the source of truth for debug APK output; no local builds.
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-debug-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: 4.3-stable
+  GODOT_TEMPLATE_VERSION: 4.3.stable
+  EXPORT_PRESET: Android Debug
+  APK_PATH: build/pickyll-debug.apk
+
+jobs:
+  android-debug:
+    name: Export Android debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: "platform-tools build-tools;34.0.0 platforms;android-34"
+          accept-android-sdk-licenses: "true"
+
+      - name: Install Godot 4 and export templates
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          GODOT_ZIP="$RUNNER_TEMP/godot.zip"
+          GODOT_DIR="$RUNNER_TEMP/godot"
+          mkdir -p "$GODOT_DIR"
+
+          curl -fsSL -o "$GODOT_ZIP" \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          unzip -q -o "$GODOT_ZIP" -d "$GODOT_DIR"
+          sudo install -m 0755 "$GODOT_DIR/Godot_v${GODOT_VERSION}_linux.x86_64" /usr/local/bin/godot
+
+          TEMPLATE_ARCHIVE="$RUNNER_TEMP/export_templates.tpz"
+          TEMPLATE_UNPACK="$RUNNER_TEMP/export_templates"
+          TEMPLATE_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/godot/export_templates/${GODOT_TEMPLATE_VERSION}"
+          mkdir -p "$TEMPLATE_DIR" "$TEMPLATE_UNPACK"
+
+          curl -fsSL -o "$TEMPLATE_ARCHIVE" \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz"
+          unzip -q -o "$TEMPLATE_ARCHIVE" -d "$TEMPLATE_UNPACK"
+          if [ -d "$TEMPLATE_UNPACK/templates" ]; then
+            cp -R "$TEMPLATE_UNPACK/templates/." "$TEMPLATE_DIR/"
+          else
+            cp -R "$TEMPLATE_UNPACK/." "$TEMPLATE_DIR/"
+          fi
+
+          test -s "$TEMPLATE_DIR/android_debug.apk"
+          godot --version
+
+      - name: Configure debug keystore and Godot editor settings
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          ANDROID_SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-$HOME/.android/sdk}}"
+          GODOT_CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}/godot"
+          KEYSTORE_PATH="$HOME/.android/debug.keystore"
+
+          test -n "${JAVA_HOME:-}"
+          test -d "$ANDROID_SDK/build-tools"
+          mkdir -p "$HOME/.android" "$GODOT_CONFIG_DIR"
+
+          if [ ! -f "$KEYSTORE_PATH" ]; then
+            keytool -keyalg RSA -genkeypair -alias androiddebugkey \
+              -keypass android -keystore "$KEYSTORE_PATH" -storepass android \
+              -dname "CN=Android Debug,O=Android,C=US" -validity 9999 \
+              -deststoretype pkcs12
+          fi
+
+          cat > "$GODOT_CONFIG_DIR/editor_settings-4.3.tres" <<EOF
+          [gd_resource type="EditorSettings" load_steps=1 format=3]
+
+          [resource]
+          export/android/android_sdk_path = "$ANDROID_SDK"
+          export/android/java_sdk_path = "$JAVA_HOME"
+          export/android/debug_keystore = "$KEYSTORE_PATH"
+          export/android/debug_keystore_user = "androiddebugkey"
+          export/android/debug_keystore_pass = "android"
+          EOF
+
+          cat "$GODOT_CONFIG_DIR/editor_settings-4.3.tres"
+
+      - name: Import project headlessly
+        shell: bash
+        run: |
+          set -euo pipefail
+          godot --headless --import
+
+      - name: Export debug APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$(dirname "$APK_PATH")"
+          godot --headless --export-debug "$EXPORT_PRESET" "$APK_PATH"
+          test -s "$APK_PATH"
+          ls -lh "$APK_PATH"
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: pickyll-debug-apk
+          path: build/pickyll-debug.apk
+          if-no-files-found: error

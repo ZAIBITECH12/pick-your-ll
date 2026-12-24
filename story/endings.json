@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "endings": [
+    {
+      "id": "E1",
+      "nameKey": "ui.ending.e1.name",
+      "summaryKey": "ui.ending.e1.summary"
+    },
+    {
+      "id": "E2",
+      "nameKey": "ui.ending.e2.name",
+      "summaryKey": "ui.ending.e2.summary"
+    },
+    {
+      "id": "E3",
+      "nameKey": "ui.ending.e3.name",
+      "summaryKey": "ui.ending.e3.summary"
+    },
+    {
+      "id": "E4",
+      "nameKey": "ui.ending.e4.name",
+      "summaryKey": "ui.ending.e4.summary"
+    },
+    {
+      "id": "E5",
+      "nameKey": "ui.ending.e5.name",
+      "summaryKey": "ui.ending.e5.summary"
+    },
+    {
+      "id": "E6",
+      "nameKey": "ui.ending.e6.name",
+      "summaryKey": "ui.ending.e6.summary"
+    }
+  ]
+}

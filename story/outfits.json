@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "outfits": [
+    {
+      "id": "outfit_debut",
+      "nameKey": "outfit.debut.name",
+      "descriptionKey": "outfit.debut.description",
+      "assetId": "protagonist_outfit_debut",
+      "source": "starting",
+      "triggerNodeId": null
+    },
+    {
+      "id": "outfit_celestes_coat",
+      "nameKey": "outfit.celestes_coat.name",
+      "descriptionKey": "outfit.celestes_coat.description",
+      "assetId": "protagonist_outfit_celestes_coat",
+      "source": "story",
+      "triggerNodeId": "ch02_n06"
+    },
+    {
+      "id": "outfit_gilded_masque",
+      "nameKey": "outfit.gilded_masque.name",
+      "descriptionKey": "outfit.gilded_masque.description",
+      "assetId": "protagonist_outfit_gilded_masque",
+      "source": "story",
+      "triggerNodeId": "ch05_n01"
+    },
+    {
+      "id": "outfit_bonus_starlight",
+      "nameKey": "outfit.bonus_starlight.name",
+      "descriptionKey": "outfit.bonus_starlight.description",
+      "assetId": "protagonist_outfit_bonus_starlight",
+      "source": "rewarded_ad",
+      "triggerNodeId": null,
+      "bonusId": "outfit_bonus_starlight"
+    },
+    {
+      "id": "outfit_bonus_velvet_rose",
+      "nameKey": "outfit.bonus_velvet_rose.name",
+      "descriptionKey": "outfit.bonus_velvet_rose.description",
+      "assetId": "protagonist_outfit_bonus_velvet_rose",
+      "source": "rewarded_ad",
+      "triggerNodeId": null,
+      "bonusId": "outfit_bonus_velvet_rose"
+    }
+  ]
+}

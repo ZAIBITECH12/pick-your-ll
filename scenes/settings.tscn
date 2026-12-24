@@ -1,0 +1,90 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/settings.gd" id="1_script"]
+[ext_resource type="Theme" path="res://assets/theme.tres" id="2_theme"]
+
+[node name="Settings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.043137, 0.039216, 0.047059, 1)
+
+[node name="SafeArea" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 96
+theme_override_constants/margin_top = 120
+theme_override_constants/margin_right = 96
+theme_override_constants/margin_bottom = 120
+
+[node name="SettingsPanel" type="PanelContainer" parent="SafeArea"]
+layout_mode = 2
+
+[node name="SettingsMargin" type="MarginContainer" parent="SafeArea/SettingsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 56
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 56
+theme_override_constants/margin_bottom = 64
+
+[node name="SettingsBox" type="VBoxContainer" parent="SafeArea/SettingsPanel/SettingsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="HeadingLabel" type="Label" parent="SafeArea/SettingsPanel/SettingsMargin/SettingsBox"]
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="TextSpeedLabel" type="Label" parent="SafeArea/SettingsPanel/SettingsMargin/SettingsBox"]
+layout_mode = 2
+theme_type_variation = &"SubtitleLabel"
+text = "Text Speed"
+
+[node name="TextSpeedSlider" type="HSlider" parent="SafeArea/SettingsPanel/SettingsMargin/SettingsBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+min_value = 10.0
+max_value = 80.0
+step = 1.0
+value = 35.0
+
+[node name="TextSpeedValue" type="Label" parent="SafeArea/SettingsPanel/SettingsMargin/SettingsBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SubtitleLabel"
+text = "35 chars/sec"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="SafeArea/SettingsPanel/SettingsMargin/SettingsBox"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BackButton" type="Button" parent="SafeArea/SettingsPanel/SettingsMargin/SettingsBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 108)
+layout_mode = 2
+text = "Back"
