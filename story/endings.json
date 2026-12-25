@@ -20,16 +20,6 @@
       "id": "E4",
       "nameKey": "ui.ending.e4.name",
       "summaryKey": "ui.ending.e4.summary"
-    },
-    {
-      "id": "E5",
-      "nameKey": "ui.ending.e5.name",
-      "summaryKey": "ui.ending.e5.summary"
-    },
-    {
-      "id": "E6",
-      "nameKey": "ui.ending.e6.name",
-      "summaryKey": "ui.ending.e6.summary"
     }
   ]
 }

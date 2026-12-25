@@ -1,9 +1,4 @@
 {
   "schemaVersion": "1.0.0",
-  "choices": {
-    "ch03_timed": {
-      "seconds": 15,
-      "defaultChoiceId": "ch03_timed_wait"
-    }
-  }
+  "choices": {}
 }

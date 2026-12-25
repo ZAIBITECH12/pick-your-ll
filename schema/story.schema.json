@@ -413,12 +413,9 @@
         "expressionId": {
           "enum": [
             "neutral",
-            "warm",
-            "amused",
-            "surprised",
-            "concerned",
-            "guarded",
-            "vulnerable",
+            "happy",
+            "sad",
+            "angry",
             "blush"
           ],
           "description": "Optional portrait expression for the speaker. Ignored for narration."

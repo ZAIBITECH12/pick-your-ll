@@ -1,26 +1,22 @@
 extends Node
 ## Persistent game state: profile, settings, run state, collections, saves, and Love Style math.
 
-const SAVE_VERSION := 1
+const SAVE_VERSION := 2
 const DEFAULT_SAVE_PATH := "user://savegame.json"
 const SETTINGS_PATH := "user://settings.cfg"
 const SETTINGS_SECTION := "settings"
-const MIN_TEXT_SPEED := 10.0
-const MAX_TEXT_SPEED := 80.0
-const DEFAULT_TEXT_SPEED := 35.0
+const MIN_TEXT_SPEED := 8.0
+const MAX_TEXT_SPEED := 65.0
+const DEFAULT_TEXT_SPEED := 22.0
 const MIN_TIMER_SECONDS := 5
 const MAX_TIMER_SECONDS := 120
 const TEXT_SIZE_VALUES := ["small", "medium", "large"]
 const BOOL_SETTING_KEYS := ["auto_advance", "timed_choices", "show_feedback", "reduce_motion", "high_contrast", "haptics"]
 
-const CHARACTER_IDS := ["chr_wren", "chr_theo", "chr_dahlia", "chr_milo"]
-const ROMANCEABLE_IDS := ["chr_wren", "chr_theo", "chr_dahlia"]
+const CHARACTER_IDS := ["chr_daniel", "chr_julian", "chr_elena"]
+const ROMANCEABLE_IDS := ["chr_daniel", "chr_julian"]
 const ALL_OUTFITS := [
-	"outfit_debut",
-	"outfit_celestes_coat",
-	"outfit_gilded_masque",
-	"outfit_bonus_starlight",
-	"outfit_bonus_velvet_rose",
+	"outfit_emerald_gala",
 ]
 const ROMANCE_START := 20
 const TRUST_START := 30
@@ -43,7 +39,7 @@ func initialize_new() -> void:
 		"ads_consent": "unknown",
 		"run": _default_run(),
 		"collection": {
-			"unlocked_outfits": ["outfit_debut"],
+			"unlocked_outfits": ["outfit_emerald_gala"],
 			"love_lines": [],
 			"endings": [],
 			"bonus_unlocked": [],
@@ -53,8 +49,8 @@ func initialize_new() -> void:
 
 func _default_profile() -> Dictionary:
 	return {
-		"name": "Curator",
-		"pronouns": "they",
+		"name": "Maya",
+		"pronouns": "she",
 		"skin": 0,
 		"face": 0,
 		"eye_shape": 0,
@@ -86,7 +82,7 @@ func _default_run() -> Dictionary:
 	return {
 		"current_chapter_id": "",
 		"current_node_id": "",
-		"background_id": "bg_theatre_exterior",
+		"background_id": "bg_harbor_cafe",
 		"music_id": "mus_title",
 		"meters": _default_meters(),
 		"clues": [],
@@ -95,8 +91,8 @@ func _default_run() -> Dictionary:
 		"love_lines": [],
 		"deductions": [],
 		"completed_chapters": [],
-		"unlocked_outfits": ["outfit_debut"],
-		"selected_outfit": "outfit_debut",
+		"unlocked_outfits": ["outfit_emerald_gala"],
+		"selected_outfit": "outfit_emerald_gala",
 		"furthest_chapter_index": 0,
 		"chapter_snapshots": {},
 		"last_ending_id": "",
@@ -108,10 +104,9 @@ func _default_run() -> Dictionary:
 
 func _default_meters() -> Dictionary:
 	return {
-		"chr_wren": {"romance": ROMANCE_START, "trust": TRUST_START},
-		"chr_theo": {"romance": ROMANCE_START, "trust": TRUST_START},
-		"chr_dahlia": {"romance": ROMANCE_START, "trust": TRUST_START},
-		"chr_milo": {"trust": TRUST_START},
+		"chr_daniel": {"romance": 25, "trust": 35},
+		"chr_julian": {"romance": 20, "trust": 25},
+		"chr_elena": {"trust": 45},
 	}
 
 
@@ -120,9 +115,9 @@ func new_game(profile: Dictionary) -> void:
 	var keep_consent: String = str(s.get("ads_consent", "unknown"))
 	var keep_collection: Dictionary = s.get("collection", {}).duplicate(true)
 	if keep_collection.is_empty():
-		keep_collection = {"unlocked_outfits": ["outfit_debut"], "love_lines": [], "endings": [], "bonus_unlocked": []}
-	if not (keep_collection.get("unlocked_outfits", []) as Array).has("outfit_debut"):
-		keep_collection["unlocked_outfits"] = ["outfit_debut"] + (keep_collection.get("unlocked_outfits", []) as Array)
+		keep_collection = {"unlocked_outfits": ["outfit_emerald_gala"], "love_lines": [], "endings": [], "bonus_unlocked": []}
+	if not (keep_collection.get("unlocked_outfits", []) as Array).has("outfit_emerald_gala"):
+		keep_collection["unlocked_outfits"] = ["outfit_emerald_gala"] + (keep_collection.get("unlocked_outfits", []) as Array)
 	s = {
 		"save_version": SAVE_VERSION,
 		"profile": _merge_profile(profile),
@@ -135,7 +130,7 @@ func new_game(profile: Dictionary) -> void:
 	for outfit_id in s["collection"]["unlocked_outfits"]:
 		(s["run"]["unlocked_outfits"] as Array).append(outfit_id)
 	if not (s["run"]["unlocked_outfits"] as Array).has(str(s["run"]["selected_outfit"])):
-		s["run"]["selected_outfit"] = "outfit_debut"
+		s["run"]["selected_outfit"] = "outfit_emerald_gala"
 
 
 func _merge_profile(profile: Dictionary) -> Dictionary:
@@ -144,9 +139,9 @@ func _merge_profile(profile: Dictionary) -> Dictionary:
 		if profile.has(key):
 			out[key] = profile[key]
 	if str(out["name"]).strip_edges().is_empty():
-		out["name"] = "Curator"
+		out["name"] = "Maya"
 	if not ["she", "he", "they"].has(str(out["pronouns"])):
-		out["pronouns"] = "they"
+		out["pronouns"] = "she"
 	for numeric_key in ["skin", "face", "eye_shape", "eye_color", "hair_style", "hair_color", "accessory"]:
 		out[numeric_key] = int(out[numeric_key])
 	return out
@@ -157,7 +152,7 @@ func set_profile(profile: Dictionary) -> void:
 
 
 func get_profile_name() -> String:
-	return str(s.get("profile", {}).get("name", "Curator"))
+	return str(s.get("profile", {}).get("name", "Maya"))
 
 
 func get_settings() -> Dictionary:
@@ -296,7 +291,7 @@ func _normalize_state(loaded: Dictionary) -> Dictionary:
 		"settings": _default_settings(),
 		"ads_consent": str(loaded.get("ads_consent", "unknown")),
 		"run": _default_run(),
-		"collection": {"unlocked_outfits": ["outfit_debut"], "love_lines": [], "endings": [], "bonus_unlocked": []},
+		"collection": {"unlocked_outfits": ["outfit_emerald_gala"], "love_lines": [], "endings": [], "bonus_unlocked": []},
 	}
 	var loaded_settings = loaded.get("settings", {})
 	if typeof(loaded_settings) == TYPE_DICTIONARY:
@@ -309,8 +304,8 @@ func _normalize_state(loaded: Dictionary) -> Dictionary:
 		for key in ["unlocked_outfits", "love_lines", "endings", "bonus_unlocked"]:
 			if typeof(loaded_collection.get(key)) == TYPE_ARRAY:
 				out["collection"][key] = (loaded_collection[key] as Array).duplicate(true)
-	if not (out["collection"]["unlocked_outfits"] as Array).has("outfit_debut"):
-		(out["collection"]["unlocked_outfits"] as Array).push_front("outfit_debut")
+	if not (out["collection"]["unlocked_outfits"] as Array).has("outfit_emerald_gala"):
+		(out["collection"]["unlocked_outfits"] as Array).push_front("outfit_emerald_gala")
 
 	var loaded_run = loaded.get("run", {})
 	var run: Dictionary = out["run"]
@@ -349,7 +344,7 @@ func _normalize_state(loaded: Dictionary) -> Dictionary:
 			if not (run["unlocked_outfits"] as Array).has(outfit_id):
 				(run["unlocked_outfits"] as Array).append(outfit_id)
 		if not (run["unlocked_outfits"] as Array).has(str(run["selected_outfit"])):
-			run["selected_outfit"] = "outfit_debut"
+			run["selected_outfit"] = "outfit_emerald_gala"
 	else:
 		for outfit_id in out["collection"]["unlocked_outfits"]:
 			(run["unlocked_outfits"] as Array).append(outfit_id)
@@ -639,4 +634,30 @@ func compute_love_style(run_override = null) -> Dictionary:
 		"closestBond": closest_bond,
 		"closestTrust": max(best_trust, 0),
 		"closestRomance": max(best_romance, 0),
+	}
+
+
+func compute_life_summary(ending_id: String = "") -> Dictionary:
+	var eid := ending_id if not ending_id.is_empty() else str(s.get("run", {}).get("last_ending_id", ""))
+	var love_key := "ui.life.love.e3"
+	if eid == "E1":
+		love_key = "ui.life.love.e1"
+	elif eid == "E2":
+		love_key = "ui.life.love.e2"
+	elif eid == "E4":
+		love_key = "ui.life.love.e4"
+	var career_key := "ui.life.career.own"
+	if has_flag("flag.career.paris_accepted"):
+		career_key = "ui.life.career.paris"
+	elif has_flag("flag.career.harbor_gallery"):
+		career_key = "ui.life.career.harbor"
+	var family_key := "ui.life.family.honest"
+	if has_flag("flag.family.saved_home"):
+		family_key = "ui.life.family.saved"
+	var friendship_key := "ui.life.friendship.strong" if get_meter("chr_elena", "trust") >= 55 else "ui.life.friendship.growing"
+	return {
+		"loveKey": love_key,
+		"careerKey": career_key,
+		"familyKey": family_key,
+		"friendshipKey": friendship_key,
 	}

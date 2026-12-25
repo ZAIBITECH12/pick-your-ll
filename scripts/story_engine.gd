@@ -194,18 +194,25 @@ func ending_summary(ending_id: String) -> String:
 	return t(str(ending.get("summaryKey", "")))
 
 
-func portrait_path(speaker_id: String, expression_id: String, selected_outfit: String) -> String:
+func portrait_path(speaker_id: String, expression_id: String, _selected_outfit: String) -> String:
+	var expr := expression_id if not expression_id.is_empty() else "neutral"
+	var candidate := ""
 	if speaker_id == "protagonist":
-		return "res://assets/characters/protagonist_%s.svg" % selected_outfit
+		candidate = "res://assets/characters/maya_%s.webp" % expr
+		if not FileAccess.file_exists(candidate):
+			candidate = "res://assets/characters/maya_neutral.webp"
+		return candidate
 	if speaker_id.begins_with("chr_"):
 		var key := speaker_id.substr(4)
-		var expr := expression_id if not expression_id.is_empty() else "neutral"
-		return "res://assets/characters/%s_%s.svg" % [key, expr]
+		candidate = "res://assets/characters/%s_%s.webp" % [key, expr]
+		if not FileAccess.file_exists(candidate):
+			candidate = "res://assets/characters/%s_neutral.webp" % key
+		return candidate
 	return ""
 
 
 func background_path(background_id: String) -> String:
-	return "res://assets/backgrounds/%s.svg" % background_id
+	return "res://assets/backgrounds/%s.webp" % background_id
 
 
 # ---------------------------------------------------------------------------

@@ -6,18 +6,6 @@
       "kind": "scene",
       "nameKey": "bonus.scene.name",
       "descriptionKey": "bonus.scene.description"
-    },
-    {
-      "id": "outfit_bonus_starlight",
-      "kind": "outfit",
-      "nameKey": "outfit.bonus_starlight.name",
-      "descriptionKey": "outfit.bonus_starlight.description"
-    },
-    {
-      "id": "outfit_bonus_velvet_rose",
-      "kind": "outfit",
-      "nameKey": "outfit.bonus_velvet_rose.name",
-      "descriptionKey": "outfit.bonus_velvet_rose.description"
     }
   ],
   "scene": {

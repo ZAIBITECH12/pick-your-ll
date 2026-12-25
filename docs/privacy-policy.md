@@ -25,7 +25,7 @@
 | What is stored? | Only on-device game data: your creator profile, story progress, clues, endings, outfits, settings, ad-consent choice, and an optional result-card image you create. |
 | Is data sold or shared? | **No.** No data is sold, shared, or disclosed to third parties. |
 | Are ads shown? | Only optional, simulated rewarded ads in **test mode** (no live ads, no data collection). They are never shown mid-story. |
-| Can I play without ads? | **Yes.** All eight chapters, all clues, all Love Lines, and all six endings are completable with zero ads, including with consent set to "No ads". |
+| Can I play without ads? | **Yes.** All three Season 1 chapters, all clues, all Love Lines, and all four endings are completable with zero ads, including with consent set to "No ads". |
 | Are purchases supported? | No in-app purchases. |
 | Is the app for children? | No. It is targeted to a **Teen (13+)** audience; all characters are adults. |
 
@@ -62,7 +62,7 @@ The app does not ask for Android runtime permissions. If a future build changes 
 - The app shows a **consent dialog** before any simulated rewarded ad can be started. The choice is stored on your device and can be changed at any time in **Settings > Ad consent** or **Bonus & Extras**.
 - The simulated overlay is a local five-second countdown; no ad network is contacted.
 - The test identifiers configured in `scripts/ads_service.gd` are Google AdMob's official **test** IDs: app ID `ca-app-pub-3940256099942544~3347511713` and rewarded unit ID `ca-app-pub-3940256099942544/5224354917`. These IDs are for testing only and must never be used for live ads.
-- The three bonus rewards (one bonus scene and two bonus outfits) are optional cosmetics/extras. They do not affect the story, clues, deductions, Love Lines, or any of the six endings, and no ad is required to finish the game.
+- The bonus reward (optional bonus epilogue scene) is purely extra. It does not affect the story, clues, deductions, Love Lines, or any of the four endings, and no ad is required to finish Season 1.
 
 ### 4.2 What each consent choice means
 
