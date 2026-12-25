@@ -1,7 +1,7 @@
 # Privacy Policy - Pick Your Love Lines
 
 **Status:** Draft for legal review and publication. **This document has not been published yet.**
-**Applies to:** Pick Your Love Lines v1.0.0 (Android), package ID placeholder `com.example.pickyourlovelines` (final ID pending).
+**Applies to:** Pick Your Love Lines v1.0.0 (Android), package ID `com.zaibitech.pickyourlovelines`.
 **Effective date:** `[EFFECTIVE DATE - to be filled before publishing]`
 **App publisher:** `[STUDIO / DEVELOPER LEGAL NAME]`, `[STUDIO ADDRESS]`
 **Privacy contact:** `[PRIVACY EMAIL ADDRESS]`

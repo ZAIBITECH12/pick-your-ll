@@ -11,7 +11,7 @@
 | Item | Current state |
 | --- | --- |
 | Android export presets | One preset: **Android Debug** (`export_presets.cfg`, `[preset.0]`). APK format, arm64-v8a only, signed with a debug keystore. |
-| Package ID | Placeholder `com.example.pickyourlovelines` in `project.godot` (`config/package_name`) and `export_presets.cfg` (`package/unique_name`). **Pending user confirmation; must end in `.pickyourlovelines`.** |
+| Package ID | `com.zaibitech.pickyourlovelines` in `project.godot` (`config/package_name`) and `export_presets.cfg` (`package/unique_name`). |
 | Debug CI build | `.github/workflows/android-debug.yml` runs on push to `main` or manual dispatch. It creates a throwaway Android debug keystore in the runner (`~/.android/debug.keystore`), writes Godot's `editor_settings-4.3.tres` with the SDK/JDK paths, imports the project, exports with `godot --headless --export-debug "Android Debug" build/pickyll-debug.apk`, and uploads the artifact `pickyll-debug-apk` (`build/pickyll-debug.apk`). The workflow passes the output path on the command line, which overrides `export_path` in the preset. |
 | Release preset / release workflow | **Not yet added.** Add them only after the final package ID and upload keystore are approved (samples below). |
 | Secrets configured | None in the repository. Configure them in GitHub as described in Section 3. |

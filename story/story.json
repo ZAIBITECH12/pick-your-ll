@@ -147,7 +147,15 @@
           "id": "ch01_05",
           "type": "dialogue",
           "textKey": "line.ch01_05",
-          "nextNodeId": "ch01_cafe_choice"
+          "nextNodeId": "ch01_06"
+        },
+        {
+          "id": "ch01_06",
+          "type": "dialogue",
+          "textKey": "line.ch01_06",
+          "nextNodeId": "ch01_cafe_choice",
+          "speakerId": "chr_daniel",
+          "expressionId": "sad"
         },
         {
           "id": "ch01_cafe_choice",
@@ -163,8 +171,8 @@
                 "stats": [
                   {
                     "characterId": "chr_daniel",
-                    "romance": 4,
-                    "trust": 4
+                    "romance": 5,
+                    "trust": 5
                   }
                 ],
                 "setMemoryFlags": [
@@ -181,7 +189,7 @@
                 "stats": [
                   {
                     "characterId": "chr_daniel",
-                    "romance": 6,
+                    "romance": 8,
                     "trust": 2
                   }
                 ],
@@ -226,7 +234,7 @@
           "textKey": "line.ch01_cafe_r_bold",
           "nextNodeId": "ch01_07",
           "speakerId": "chr_daniel",
-          "expressionId": "happy"
+          "expressionId": "blush"
         },
         {
           "id": "ch01_cafe_r_receipt",
@@ -256,17 +264,9 @@
           "id": "ch01_09",
           "type": "dialogue",
           "textKey": "line.ch01_09",
-          "nextNodeId": "ch01_10",
-          "speakerId": "protagonist",
-          "expressionId": "neutral"
-        },
-        {
-          "id": "ch01_10",
-          "type": "dialogue",
-          "textKey": "line.ch01_10",
           "nextNodeId": "ch01_career_choice",
           "speakerId": "chr_elena",
-          "expressionId": "blush"
+          "expressionId": "sad"
         },
         {
           "id": "ch01_career_choice",
@@ -328,7 +328,7 @@
           "id": "ch01_career_r1",
           "type": "dialogue",
           "textKey": "line.ch01_career_r1",
-          "nextNodeId": "ch01_12",
+          "nextNodeId": "ch01_10",
           "speakerId": "chr_elena",
           "expressionId": "happy"
         },
@@ -336,7 +336,7 @@
           "id": "ch01_career_r2",
           "type": "dialogue",
           "textKey": "line.ch01_career_r2",
-          "nextNodeId": "ch01_12",
+          "nextNodeId": "ch01_10",
           "speakerId": "chr_elena",
           "expressionId": "neutral"
         },
@@ -344,44 +344,38 @@
           "id": "ch01_career_r3",
           "type": "dialogue",
           "textKey": "line.ch01_career_r3",
-          "nextNodeId": "ch01_12",
+          "nextNodeId": "ch01_10",
           "speakerId": "chr_elena",
           "expressionId": "happy"
+        },
+        {
+          "id": "ch01_10",
+          "type": "dialogue",
+          "textKey": "line.ch01_10",
+          "nextNodeId": "ch01_11",
+          "backgroundId": "bg_grand_gallery",
+          "musicId": "mus_title"
+        },
+        {
+          "id": "ch01_11",
+          "type": "dialogue",
+          "textKey": "line.ch01_11",
+          "nextNodeId": "ch01_12",
+          "speakerId": "chr_julian",
+          "expressionId": "neutral"
         },
         {
           "id": "ch01_12",
           "type": "dialogue",
           "textKey": "line.ch01_12",
           "nextNodeId": "ch01_13",
-          "backgroundId": "bg_grand_gallery",
-          "musicId": "mus_title"
+          "speakerId": "protagonist",
+          "expressionId": "neutral"
         },
         {
           "id": "ch01_13",
           "type": "dialogue",
           "textKey": "line.ch01_13",
-          "nextNodeId": "ch01_14"
-        },
-        {
-          "id": "ch01_14",
-          "type": "dialogue",
-          "textKey": "line.ch01_14",
-          "nextNodeId": "ch01_15",
-          "speakerId": "chr_julian",
-          "expressionId": "neutral"
-        },
-        {
-          "id": "ch01_15",
-          "type": "dialogue",
-          "textKey": "line.ch01_15",
-          "nextNodeId": "ch01_16",
-          "speakerId": "protagonist",
-          "expressionId": "neutral"
-        },
-        {
-          "id": "ch01_16",
-          "type": "dialogue",
-          "textKey": "line.ch01_16",
           "nextNodeId": "ch01_julian_choice",
           "speakerId": "chr_julian",
           "expressionId": "happy"
@@ -400,8 +394,8 @@
                 "stats": [
                   {
                     "characterId": "chr_julian",
-                    "romance": 4,
-                    "trust": 5
+                    "romance": 5,
+                    "trust": 6
                   }
                 ],
                 "setMemoryFlags": [
@@ -418,7 +412,7 @@
                 "stats": [
                   {
                     "characterId": "chr_julian",
-                    "romance": 6,
+                    "romance": 7,
                     "trust": 2
                   }
                 ],
@@ -437,7 +431,7 @@
                   {
                     "characterId": "chr_julian",
                     "romance": 4,
-                    "trust": 4
+                    "trust": 5
                   }
                 ],
                 "setMemoryFlags": [
@@ -451,7 +445,7 @@
           "id": "ch01_julian_r1",
           "type": "dialogue",
           "textKey": "line.ch01_julian_r1",
-          "nextNodeId": "ch01_18",
+          "nextNodeId": "ch01_14",
           "speakerId": "chr_julian",
           "expressionId": "blush"
         },
@@ -459,7 +453,7 @@
           "id": "ch01_julian_r2",
           "type": "dialogue",
           "textKey": "line.ch01_julian_r2",
-          "nextNodeId": "ch01_18",
+          "nextNodeId": "ch01_14",
           "speakerId": "chr_julian",
           "expressionId": "happy"
         },
@@ -467,36 +461,36 @@
           "id": "ch01_julian_r3",
           "type": "dialogue",
           "textKey": "line.ch01_julian_r3",
-          "nextNodeId": "ch01_18",
+          "nextNodeId": "ch01_14",
           "speakerId": "chr_julian",
           "expressionId": "sad"
         },
         {
-          "id": "ch01_18",
+          "id": "ch01_14",
           "type": "dialogue",
-          "textKey": "line.ch01_18",
-          "nextNodeId": "ch01_19"
+          "textKey": "line.ch01_14",
+          "nextNodeId": "ch01_15"
         },
         {
-          "id": "ch01_19",
+          "id": "ch01_15",
           "type": "dialogue",
-          "textKey": "line.ch01_19",
-          "nextNodeId": "ch01_20",
+          "textKey": "line.ch01_15",
+          "nextNodeId": "ch01_16",
           "speakerId": "protagonist",
           "expressionId": "sad"
         },
         {
-          "id": "ch01_20",
+          "id": "ch01_16",
           "type": "dialogue",
-          "textKey": "line.ch01_20",
-          "nextNodeId": "ch01_21",
+          "textKey": "line.ch01_16",
+          "nextNodeId": "ch01_17",
           "musicId": "mus_suspense"
         },
         {
-          "id": "ch01_21",
+          "id": "ch01_17",
           "type": "dialogue",
-          "textKey": "line.ch01_21",
-          "nextNodeId": "ch01_22",
+          "textKey": "line.ch01_17",
+          "nextNodeId": "ch01_18",
           "effects": {
             "addClueIds": [
               "C02"
@@ -504,25 +498,19 @@
           }
         },
         {
-          "id": "ch01_22",
+          "id": "ch01_18",
           "type": "dialogue",
-          "textKey": "line.ch01_22",
-          "nextNodeId": "ch01_23",
+          "textKey": "line.ch01_18",
+          "nextNodeId": "ch01_19",
           "speakerId": "chr_elena",
           "expressionId": "angry"
         },
         {
-          "id": "ch01_23",
+          "id": "ch01_19",
           "type": "dialogue",
-          "textKey": "line.ch01_23",
-          "nextNodeId": "ch01_24",
-          "backgroundId": "bg_vault_corridor"
-        },
-        {
-          "id": "ch01_24",
-          "type": "dialogue",
-          "textKey": "line.ch01_24",
-          "nextNodeId": "ch01_25",
+          "textKey": "line.ch01_19",
+          "nextNodeId": "ch01_20",
+          "backgroundId": "bg_vault_corridor",
           "effects": {
             "addClueIds": [
               "C01"
@@ -530,31 +518,31 @@
           }
         },
         {
-          "id": "ch01_25",
+          "id": "ch01_20",
           "type": "dialogue",
-          "textKey": "line.ch01_25",
-          "nextNodeId": "ch01_26",
+          "textKey": "line.ch01_20",
+          "nextNodeId": "ch01_21",
           "speakerId": "chr_daniel",
           "expressionId": "sad"
         },
         {
-          "id": "ch01_26",
+          "id": "ch01_21",
           "type": "dialogue",
-          "textKey": "line.ch01_26",
-          "nextNodeId": "ch01_27"
+          "textKey": "line.ch01_21",
+          "nextNodeId": "ch01_22"
         },
         {
-          "id": "ch01_27",
+          "id": "ch01_22",
           "type": "dialogue",
-          "textKey": "line.ch01_27",
-          "nextNodeId": "ch01_28",
+          "textKey": "line.ch01_22",
+          "nextNodeId": "ch01_23",
           "speakerId": "chr_julian",
           "expressionId": "angry"
         },
         {
-          "id": "ch01_28",
+          "id": "ch01_23",
           "type": "dialogue",
-          "textKey": "line.ch01_28",
+          "textKey": "line.ch01_23",
           "nextNodeId": "ch01_cliff_choice",
           "speakerId": "protagonist",
           "expressionId": "angry"
@@ -573,7 +561,7 @@
                   {
                     "characterId": "chr_daniel",
                     "romance": 4,
-                    "trust": 8
+                    "trust": 9
                   },
                   {
                     "characterId": "chr_julian",
@@ -593,7 +581,7 @@
                 "stats": [
                   {
                     "characterId": "chr_julian",
-                    "romance": 4,
+                    "romance": 5,
                     "trust": 8
                   },
                   {
@@ -614,7 +602,7 @@
                 "stats": [
                   {
                     "characterId": "chr_elena",
-                    "trust": 6
+                    "trust": 8
                   },
                   {
                     "characterId": "chr_daniel",
@@ -636,7 +624,7 @@
           "id": "ch01_cliff_r1",
           "type": "dialogue",
           "textKey": "line.ch01_cliff_r1",
-          "nextNodeId": "ch01_29_end",
+          "nextNodeId": "ch01_24",
           "speakerId": "chr_daniel",
           "expressionId": "sad"
         },
@@ -644,7 +632,7 @@
           "id": "ch01_cliff_r2",
           "type": "dialogue",
           "textKey": "line.ch01_cliff_r2",
-          "nextNodeId": "ch01_29_end",
+          "nextNodeId": "ch01_24",
           "speakerId": "chr_julian",
           "expressionId": "sad"
         },
@@ -652,15 +640,15 @@
           "id": "ch01_cliff_r3",
           "type": "dialogue",
           "textKey": "line.ch01_cliff_r3",
-          "nextNodeId": "ch01_29_end",
+          "nextNodeId": "ch01_24",
           "speakerId": "protagonist",
           "expressionId": "angry"
         },
         {
-          "id": "ch01_29_end",
+          "id": "ch01_24",
           "type": "dialogue",
-          "textKey": "line.ch01_29_end",
-          "nextNodeId": "ch01_30",
+          "textKey": "line.ch01_24",
+          "nextNodeId": "ch01_25",
           "effects": {
             "addClueIds": [
               "C03"
@@ -668,9 +656,9 @@
           }
         },
         {
-          "id": "ch01_30",
+          "id": "ch01_25",
           "type": "dialogue",
-          "textKey": "line.ch01_30",
+          "textKey": "line.ch01_25",
           "nextNodeId": "ch01_end"
         },
         {
@@ -709,7 +697,7 @@
           "textKey": "line.ch02_03",
           "nextNodeId": "ch02_studio_choice",
           "speakerId": "protagonist",
-          "expressionId": "sad"
+          "expressionId": "angry"
         },
         {
           "id": "ch02_studio_choice",
@@ -724,7 +712,7 @@
                 "stats": [
                   {
                     "characterId": "chr_elena",
-                    "trust": 8
+                    "trust": 10
                   }
                 ],
                 "addClueIds": [
@@ -743,7 +731,7 @@
                 "stats": [
                   {
                     "characterId": "chr_elena",
-                    "trust": 6
+                    "trust": 7
                   }
                 ],
                 "setMemoryFlags": [
@@ -773,7 +761,7 @@
           "id": "ch02_studio_r1",
           "type": "dialogue",
           "textKey": "line.ch02_studio_r1",
-          "nextNodeId": "ch02_05",
+          "nextNodeId": "ch02_04",
           "speakerId": "chr_elena",
           "expressionId": "happy"
         },
@@ -781,7 +769,7 @@
           "id": "ch02_studio_r2",
           "type": "dialogue",
           "textKey": "line.ch02_studio_r2",
-          "nextNodeId": "ch02_05",
+          "nextNodeId": "ch02_04",
           "speakerId": "chr_elena",
           "expressionId": "happy"
         },
@@ -789,46 +777,46 @@
           "id": "ch02_studio_r3",
           "type": "dialogue",
           "textKey": "line.ch02_studio_r3",
-          "nextNodeId": "ch02_05",
+          "nextNodeId": "ch02_04",
           "speakerId": "chr_elena",
           "expressionId": "sad"
+        },
+        {
+          "id": "ch02_04",
+          "type": "dialogue",
+          "textKey": "line.ch02_04",
+          "nextNodeId": "ch02_05",
+          "backgroundId": "bg_harbor_cafe",
+          "musicId": "mus_romance"
         },
         {
           "id": "ch02_05",
           "type": "dialogue",
           "textKey": "line.ch02_05",
           "nextNodeId": "ch02_06",
-          "backgroundId": "bg_harbor_cafe",
-          "musicId": "mus_romance"
+          "speakerId": "chr_daniel",
+          "expressionId": "sad"
         },
         {
           "id": "ch02_06",
           "type": "dialogue",
           "textKey": "line.ch02_06",
           "nextNodeId": "ch02_07",
-          "speakerId": "chr_daniel",
-          "expressionId": "sad"
+          "speakerId": "protagonist",
+          "expressionId": "angry"
         },
         {
           "id": "ch02_07",
           "type": "dialogue",
           "textKey": "line.ch02_07",
           "nextNodeId": "ch02_08",
-          "speakerId": "protagonist",
-          "expressionId": "angry"
+          "speakerId": "chr_daniel",
+          "expressionId": "sad"
         },
         {
           "id": "ch02_08",
           "type": "dialogue",
           "textKey": "line.ch02_08",
-          "nextNodeId": "ch02_09",
-          "speakerId": "chr_daniel",
-          "expressionId": "sad"
-        },
-        {
-          "id": "ch02_09",
-          "type": "dialogue",
-          "textKey": "line.ch02_09",
           "nextNodeId": "ch02_daniel_line",
           "speakerId": "chr_daniel",
           "expressionId": "blush"
@@ -865,7 +853,7 @@
                 "stats": [
                   {
                     "characterId": "chr_daniel",
-                    "romance": 12,
+                    "romance": 13,
                     "trust": 6
                   }
                 ],
@@ -883,8 +871,8 @@
                 "stats": [
                   {
                     "characterId": "chr_daniel",
-                    "romance": 2,
-                    "trust": 8
+                    "romance": 3,
+                    "trust": 9
                   }
                 ],
                 "setMemoryFlags": [
@@ -899,7 +887,7 @@
           "id": "ch02_daniel_r1",
           "type": "dialogue",
           "textKey": "line.ch02_daniel_r1",
-          "nextNodeId": "ch02_11",
+          "nextNodeId": "ch02_09",
           "speakerId": "chr_daniel",
           "expressionId": "blush"
         },
@@ -907,7 +895,7 @@
           "id": "ch02_daniel_r2",
           "type": "dialogue",
           "textKey": "line.ch02_daniel_r2",
-          "nextNodeId": "ch02_11",
+          "nextNodeId": "ch02_09",
           "speakerId": "chr_daniel",
           "expressionId": "happy"
         },
@@ -915,8 +903,24 @@
           "id": "ch02_daniel_r3",
           "type": "dialogue",
           "textKey": "line.ch02_daniel_r3",
-          "nextNodeId": "ch02_11",
+          "nextNodeId": "ch02_09",
           "speakerId": "chr_daniel",
+          "expressionId": "neutral"
+        },
+        {
+          "id": "ch02_09",
+          "type": "dialogue",
+          "textKey": "line.ch02_09",
+          "nextNodeId": "ch02_10",
+          "backgroundId": "bg_estate_conservatory",
+          "musicId": "mus_title"
+        },
+        {
+          "id": "ch02_10",
+          "type": "dialogue",
+          "textKey": "line.ch02_10",
+          "nextNodeId": "ch02_11",
+          "speakerId": "chr_julian",
           "expressionId": "neutral"
         },
         {
@@ -924,8 +928,11 @@
           "type": "dialogue",
           "textKey": "line.ch02_11",
           "nextNodeId": "ch02_12",
-          "backgroundId": "bg_estate_conservatory",
-          "musicId": "mus_title"
+          "effects": {
+            "addClueIds": [
+              "C05"
+            ]
+          }
         },
         {
           "id": "ch02_12",
@@ -933,18 +940,15 @@
           "textKey": "line.ch02_12",
           "nextNodeId": "ch02_13",
           "speakerId": "chr_julian",
-          "expressionId": "neutral"
+          "expressionId": "sad"
         },
         {
           "id": "ch02_13",
           "type": "dialogue",
           "textKey": "line.ch02_13",
           "nextNodeId": "ch02_14",
-          "effects": {
-            "addClueIds": [
-              "C05"
-            ]
-          }
+          "speakerId": "protagonist",
+          "expressionId": "angry"
         },
         {
           "id": "ch02_14",
@@ -958,22 +962,6 @@
           "id": "ch02_15",
           "type": "dialogue",
           "textKey": "line.ch02_15",
-          "nextNodeId": "ch02_16",
-          "speakerId": "protagonist",
-          "expressionId": "angry"
-        },
-        {
-          "id": "ch02_16",
-          "type": "dialogue",
-          "textKey": "line.ch02_16",
-          "nextNodeId": "ch02_17",
-          "speakerId": "chr_julian",
-          "expressionId": "sad"
-        },
-        {
-          "id": "ch02_17",
-          "type": "dialogue",
-          "textKey": "line.ch02_17",
           "nextNodeId": "ch02_julian_line",
           "speakerId": "chr_julian",
           "expressionId": "blush"
@@ -1010,7 +998,7 @@
                 "stats": [
                   {
                     "characterId": "chr_julian",
-                    "romance": 12,
+                    "romance": 13,
                     "trust": 8
                   }
                 ],
@@ -1028,8 +1016,8 @@
                 "stats": [
                   {
                     "characterId": "chr_julian",
-                    "romance": 4,
-                    "trust": 7
+                    "romance": 5,
+                    "trust": 8
                   }
                 ],
                 "setMemoryFlags": [
@@ -1043,7 +1031,7 @@
           "id": "ch02_julian_r1",
           "type": "dialogue",
           "textKey": "line.ch02_julian_r1",
-          "nextNodeId": "ch02_19",
+          "nextNodeId": "ch02_16",
           "speakerId": "chr_julian",
           "expressionId": "blush"
         },
@@ -1051,7 +1039,7 @@
           "id": "ch02_julian_r2",
           "type": "dialogue",
           "textKey": "line.ch02_julian_r2",
-          "nextNodeId": "ch02_19",
+          "nextNodeId": "ch02_16",
           "speakerId": "chr_julian",
           "expressionId": "happy"
         },
@@ -1059,14 +1047,14 @@
           "id": "ch02_julian_r3",
           "type": "dialogue",
           "textKey": "line.ch02_julian_r3",
-          "nextNodeId": "ch02_19",
+          "nextNodeId": "ch02_16",
           "speakerId": "chr_julian",
           "expressionId": "neutral"
         },
         {
-          "id": "ch02_19",
+          "id": "ch02_16",
           "type": "dialogue",
-          "textKey": "line.ch02_19",
+          "textKey": "line.ch02_16",
           "nextNodeId": "ch02_family_choice",
           "backgroundId": "bg_restoration_studio",
           "musicId": "mus_suspense"
@@ -1107,7 +1095,7 @@
                   },
                   {
                     "characterId": "chr_julian",
-                    "trust": 4
+                    "trust": 5
                   }
                 ],
                 "addClueIds": [
@@ -1124,7 +1112,7 @@
           "id": "ch02_family_r1",
           "type": "dialogue",
           "textKey": "line.ch02_family_r1",
-          "nextNodeId": "ch02_21",
+          "nextNodeId": "ch02_17",
           "speakerId": "protagonist",
           "expressionId": "happy"
         },
@@ -1132,15 +1120,15 @@
           "id": "ch02_family_r2",
           "type": "dialogue",
           "textKey": "line.ch02_family_r2",
-          "nextNodeId": "ch02_21",
+          "nextNodeId": "ch02_17",
           "speakerId": "protagonist",
           "expressionId": "neutral"
         },
         {
-          "id": "ch02_21",
+          "id": "ch02_17",
           "type": "dialogue",
-          "textKey": "line.ch02_21",
-          "nextNodeId": "ch02_22",
+          "textKey": "line.ch02_17",
+          "nextNodeId": "ch02_18",
           "effects": {
             "addClueIds": [
               "C07"
@@ -1148,15 +1136,15 @@
           }
         },
         {
-          "id": "ch02_22",
+          "id": "ch02_18",
           "type": "dialogue",
-          "textKey": "line.ch02_22",
-          "nextNodeId": "ch02_23"
+          "textKey": "line.ch02_18",
+          "nextNodeId": "ch02_19"
         },
         {
-          "id": "ch02_23",
+          "id": "ch02_19",
           "type": "dialogue",
-          "textKey": "line.ch02_23",
+          "textKey": "line.ch02_19",
           "nextNodeId": "ch02_end"
         },
         {
@@ -1204,7 +1192,7 @@
           "id": "ch03_elena_strong",
           "type": "dialogue",
           "textKey": "line.ch03_elena_strong",
-          "nextNodeId": "ch03_03",
+          "nextNodeId": "ch03_02",
           "speakerId": "chr_elena",
           "expressionId": "happy"
         },
@@ -1212,22 +1200,30 @@
           "id": "ch03_elena_warm",
           "type": "dialogue",
           "textKey": "line.ch03_elena_warm",
-          "nextNodeId": "ch03_03",
+          "nextNodeId": "ch03_02",
           "speakerId": "chr_elena",
           "expressionId": "neutral"
+        },
+        {
+          "id": "ch03_02",
+          "type": "dialogue",
+          "textKey": "line.ch03_02",
+          "nextNodeId": "ch03_03"
         },
         {
           "id": "ch03_03",
           "type": "dialogue",
           "textKey": "line.ch03_03",
-          "nextNodeId": "ch03_04"
+          "nextNodeId": "ch03_04",
+          "speakerId": "protagonist",
+          "expressionId": "angry"
         },
         {
           "id": "ch03_04",
           "type": "dialogue",
           "textKey": "line.ch03_04",
           "nextNodeId": "ch03_05",
-          "speakerId": "chr_daniel",
+          "speakerId": "chr_julian",
           "expressionId": "neutral"
         },
         {
@@ -1235,8 +1231,8 @@
           "type": "dialogue",
           "textKey": "line.ch03_05",
           "nextNodeId": "ch03_truth_cb",
-          "speakerId": "chr_julian",
-          "expressionId": "neutral"
+          "speakerId": "chr_daniel",
+          "expressionId": "sad"
         },
         {
           "id": "ch03_truth_cb",
@@ -1262,7 +1258,7 @@
           "id": "ch03_truth_full",
           "type": "dialogue",
           "textKey": "line.ch03_truth_full",
-          "nextNodeId": "ch03_07",
+          "nextNodeId": "ch03_verdict_choice",
           "speakerId": "protagonist",
           "expressionId": "happy",
           "musicId": "mus_romance"
@@ -1271,29 +1267,92 @@
           "id": "ch03_truth_std",
           "type": "dialogue",
           "textKey": "line.ch03_truth_std",
-          "nextNodeId": "ch03_07",
+          "nextNodeId": "ch03_verdict_choice",
           "speakerId": "protagonist",
           "expressionId": "neutral",
           "musicId": "mus_romance"
         },
         {
+          "id": "ch03_verdict_choice",
+          "type": "choice",
+          "promptKey": "prompt.ch03_verdict_choice",
+          "choices": [
+            {
+              "id": "ch03_verdict_expose",
+              "textKey": "choice.ch03_verdict_expose",
+              "nextNodeId": "ch03_verdict_r1",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_elena",
+                    "trust": 8
+                  },
+                  {
+                    "characterId": "chr_julian",
+                    "trust": 4
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.verdict.public"
+                ]
+              }
+            },
+            {
+              "id": "ch03_verdict_protect",
+              "textKey": "choice.ch03_verdict_protect",
+              "nextNodeId": "ch03_verdict_r2",
+              "effects": {
+                "stats": [
+                  {
+                    "characterId": "chr_daniel",
+                    "trust": 6
+                  },
+                  {
+                    "characterId": "chr_julian",
+                    "trust": 8
+                  }
+                ],
+                "setMemoryFlags": [
+                  "flag.verdict.quiet"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ch03_verdict_r1",
+          "type": "dialogue",
+          "textKey": "line.ch03_verdict_r1",
+          "nextNodeId": "ch03_06",
+          "speakerId": "chr_julian",
+          "expressionId": "happy"
+        },
+        {
+          "id": "ch03_verdict_r2",
+          "type": "dialogue",
+          "textKey": "line.ch03_verdict_r2",
+          "nextNodeId": "ch03_06",
+          "speakerId": "chr_daniel",
+          "expressionId": "happy"
+        },
+        {
+          "id": "ch03_06",
+          "type": "dialogue",
+          "textKey": "line.ch03_06",
+          "nextNodeId": "ch03_07"
+        },
+        {
           "id": "ch03_07",
           "type": "dialogue",
           "textKey": "line.ch03_07",
-          "nextNodeId": "ch03_08"
+          "nextNodeId": "ch03_08",
+          "speakerId": "chr_daniel",
+          "expressionId": "blush"
         },
         {
           "id": "ch03_08",
           "type": "dialogue",
           "textKey": "line.ch03_08",
-          "nextNodeId": "ch03_09",
-          "speakerId": "chr_daniel",
-          "expressionId": "blush"
-        },
-        {
-          "id": "ch03_09",
-          "type": "dialogue",
-          "textKey": "line.ch03_09",
           "nextNodeId": "ch03_future_choice",
           "speakerId": "chr_julian",
           "expressionId": "blush"
@@ -1306,7 +1365,7 @@
             {
               "id": "ch03_future_paris",
               "textKey": "choice.ch03_future_paris",
-              "nextNodeId": "ch03_11",
+              "nextNodeId": "ch03_09",
               "effects": {
                 "stats": [
                   {
@@ -1322,7 +1381,7 @@
             {
               "id": "ch03_future_harbor",
               "textKey": "choice.ch03_future_harbor",
-              "nextNodeId": "ch03_11",
+              "nextNodeId": "ch03_09",
               "effects": {
                 "stats": [
                   {
@@ -1342,7 +1401,7 @@
             {
               "id": "ch03_future_both",
               "textKey": "choice.ch03_future_both",
-              "nextNodeId": "ch03_11",
+              "nextNodeId": "ch03_09",
               "effects": {
                 "stats": [
                   {
@@ -1358,9 +1417,9 @@
           ]
         },
         {
-          "id": "ch03_11",
+          "id": "ch03_09",
           "type": "dialogue",
-          "textKey": "line.ch03_11",
+          "textKey": "line.ch03_09",
           "nextNodeId": "ch03_heart"
         },
         {

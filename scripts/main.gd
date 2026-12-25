@@ -1143,6 +1143,8 @@ func _render_dialogue(node: Dictionary) -> void:
 	var speaker_name: String = "" if speaker_id.is_empty() else str(engine.character_name(speaker_id))
 	_speaker_label.text = speaker_name
 	_speaker_label.visible = not speaker_name.is_empty()
+	if not bool(state.get_settings().get("high_contrast", false)):
+		_text_label.add_theme_color_override("font_color", Color("DFD4E3") if speaker_id.is_empty() else Color("FBF5EE"))
 	_full_text = engine.t(str(node.get("textKey", "")))
 	_text_label.text = _full_text
 	_text_label.visible_characters = 0

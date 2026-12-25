@@ -9,7 +9,7 @@
 | Field | Value |
 | --- | --- |
 | Title (max 30 chars) | **Pick Your Love Lines** |
-| Package ID | `com.example.pickyourlovelines` *(placeholder — replace before Play upload)* |
+| Package ID | `com.zaibitech.pickyourlovelines` |
 | Version | `1.0.0` (version code `1`) |
 | Category | Games > Adventure / Simulation |
 | Price | Free (no in-app purchases) |
@@ -58,7 +58,7 @@
 ## Pre-Submission Checklist
 
 - [ ] Approve final Nano Banana 3 art (including optional `angry` and dedicated `blush` expressions once quota resets).
-- [ ] Replace `com.example.pickyourlovelines` with final package ID ending in `.pickyourlovelines`.
+- [ ] Verify package ID `com.zaibitech.pickyourlovelines` matches your Google Play Console listing before first upload.
 - [ ] Fill `[DEVELOPER NAME]`, `[SUPPORT EMAIL]`, and `[PRIVACY POLICY URL]`.
 - [ ] Capture 4–8 final 1080×1920 screenshots and a 1024×500 feature graphic from the real APK.
 - [ ] Confirm whether to ship with test-mode ads or integrate live AdMob/UMP IDs after approval.

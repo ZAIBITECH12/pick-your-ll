@@ -10,7 +10,7 @@
 
 | # | Item | Current state in repo | Action required | Blocker? |
 | --- | --- | --- | --- | --- |
-| A1 | Final package ID | `com.example.pickyourlovelines` in `project.godot` and `export_presets.cfg` | User confirms final ID ending in `.pickyourlovelines`; update every reference before uploading anything to Play | **Yes** |
+| A1 | Final package ID | `com.zaibitech.pickyourlovelines` set in `project.godot` and `export_presets.cfg` | Register this exact ID in Play Console on first upload | No |
 | A2 | Studio / legal entity, address, privacy email | Not set; bracketed placeholders in `docs/privacy-policy.md` | Fill and legal-review the policy | **Yes** |
 | A3 | Privacy policy URL | Not hosted; `[PRIVACY POLICY URL]` placeholder | Publish `docs/privacy-policy.md` at a public HTTPS URL; add to Play Console | **Yes** |
 | A4 | Support email, developer name | Bracketed placeholders in `docs/store-listing.md` | Fill in Play Console and listing copy | **Yes** |
